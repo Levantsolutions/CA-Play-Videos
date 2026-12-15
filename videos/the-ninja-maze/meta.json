@@ -1,0 +1,23 @@
+{
+  "slug": "the-ninja-maze",
+  "title": "The Ninja Maze",
+  "url": "https://cleanarcade.com/games/the-ninja-maze.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/the-ninja-maze.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/the-ninja-maze/the-ninja-maze_take1.mp4",
+      "size_mb": 0.23,
+      "recorded_at": "2026-12-15T02:13:40.850103+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/the-ninja-maze.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/the-ninja-maze/the-ninja-maze_take2.mp4",
+      "size_mb": 0.22,
+      "recorded_at": "2026-12-15T02:14:41.577213+00:00"
+    }
+  ]
+}

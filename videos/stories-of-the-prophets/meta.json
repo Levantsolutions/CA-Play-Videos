@@ -1,0 +1,23 @@
+{
+  "slug": "stories-of-the-prophets",
+  "title": "Stories Of The Prophets",
+  "url": "https://cleanarcade.com/games/stories-of-the-prophets.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/stories-of-the-prophets.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/stories-of-the-prophets/stories-of-the-prophets_take1.mp4",
+      "size_mb": 0.35,
+      "recorded_at": "2026-12-15T02:15:03.907714+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/stories-of-the-prophets.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/stories-of-the-prophets/stories-of-the-prophets_take2.mp4",
+      "size_mb": 0.37,
+      "recorded_at": "2026-12-15T02:15:38.617168+00:00"
+    }
+  ]
+}

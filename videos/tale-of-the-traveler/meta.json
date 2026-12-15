@@ -1,0 +1,23 @@
+{
+  "slug": "tale-of-the-traveler",
+  "title": "Tale Of The Traveler",
+  "url": "https://cleanarcade.com/games/tale-of-the-traveler.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/tale-of-the-traveler.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/tale-of-the-traveler/tale-of-the-traveler_take1.mp4",
+      "size_mb": 2.8,
+      "recorded_at": "2026-12-15T02:39:01.505823+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/tale-of-the-traveler.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/tale-of-the-traveler/tale-of-the-traveler_take2.mp4",
+      "size_mb": 2.42,
+      "recorded_at": "2026-12-15T02:39:49.485959+00:00"
+    }
+  ]
+}

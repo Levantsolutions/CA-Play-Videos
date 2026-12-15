@@ -1,0 +1,23 @@
+{
+  "slug": "shatranj-chess",
+  "title": "Shatranj Chess",
+  "url": "https://cleanarcade.com/games/shatranj-chess.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/shatranj-chess.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/shatranj-chess/shatranj-chess_take1.mp4",
+      "size_mb": 0.25,
+      "recorded_at": "2026-12-15T02:09:54.052091+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/shatranj-chess.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/shatranj-chess/shatranj-chess_take2.mp4",
+      "size_mb": 0.29,
+      "recorded_at": "2026-12-15T02:10:26.545408+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "air-hockey",
+  "title": "Air Hockey",
+  "url": "https://cleanarcade.com/games/air-hockey.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/air-hockey.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/air-hockey/air-hockey_take1.mp4",
+      "size_mb": 0.35,
+      "recorded_at": "2026-12-15T01:54:55.988648+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/air-hockey.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/air-hockey/air-hockey_take2.mp4",
+      "size_mb": 0.47,
+      "recorded_at": "2026-12-15T01:55:30.518490+00:00"
+    }
+  ]
+}

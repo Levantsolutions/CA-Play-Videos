@@ -1,0 +1,23 @@
+{
+  "slug": "zaqzooqs-team-trail",
+  "title": "Zaqzooqs Team Trail",
+  "url": "https://cleanarcade.com/games/zaqzooqs-team-trail.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/zaqzooqs-team-trail.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/zaqzooqs-team-trail/zaqzooqs-team-trail_take1.mp4",
+      "size_mb": 0.38,
+      "recorded_at": "2026-12-15T02:30:40.825728+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/zaqzooqs-team-trail.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/zaqzooqs-team-trail/zaqzooqs-team-trail_take2.mp4",
+      "size_mb": 0.58,
+      "recorded_at": "2026-12-15T02:31:16.955828+00:00"
+    }
+  ]
+}

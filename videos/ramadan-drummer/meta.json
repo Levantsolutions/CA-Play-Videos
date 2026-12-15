@@ -1,0 +1,23 @@
+{
+  "slug": "ramadan-drummer",
+  "title": "Ramadan Drummer",
+  "url": "https://cleanarcade.com/games/ramadan-drummer.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/ramadan-drummer.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/ramadan-drummer/ramadan-drummer_take1.mp4",
+      "size_mb": 0.48,
+      "recorded_at": "2026-12-15T02:13:39.752851+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/ramadan-drummer.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/ramadan-drummer/ramadan-drummer_take2.mp4",
+      "size_mb": 0.52,
+      "recorded_at": "2026-12-15T02:15:06.891802+00:00"
+    }
+  ]
+}

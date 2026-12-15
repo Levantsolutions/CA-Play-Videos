@@ -1,0 +1,23 @@
+{
+  "slug": "carrom-strike",
+  "title": "Carrom Strike",
+  "url": "https://cleanarcade.com/games/carrom-strike.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/carrom-strike.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/carrom-strike/carrom-strike_take1.mp4",
+      "size_mb": 0.32,
+      "recorded_at": "2026-12-15T01:59:06.157477+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/carrom-strike.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/carrom-strike/carrom-strike_take2.mp4",
+      "size_mb": 0.47,
+      "recorded_at": "2026-12-15T01:59:39.271679+00:00"
+    }
+  ]
+}

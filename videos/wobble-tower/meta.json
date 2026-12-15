@@ -1,0 +1,23 @@
+{
+  "slug": "wobble-tower",
+  "title": "Wobble Tower",
+  "url": "https://cleanarcade.com/games/wobble-tower.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/wobble-tower.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/wobble-tower/wobble-tower_take1.mp4",
+      "size_mb": 0.06,
+      "recorded_at": "2026-12-15T02:16:01.816967+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/wobble-tower.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/wobble-tower/wobble-tower_take2.mp4",
+      "size_mb": 0.06,
+      "recorded_at": "2026-12-15T02:17:31.669227+00:00"
+    }
+  ]
+}

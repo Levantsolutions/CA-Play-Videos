@@ -1,0 +1,23 @@
+{
+  "slug": "companions-of-the-oasis",
+  "title": "Companions Of The Oasis",
+  "url": "https://cleanarcade.com/games/companions-of-the-oasis.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/companions-of-the-oasis.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/companions-of-the-oasis/companions-of-the-oasis_take1.mp4",
+      "size_mb": 1.96,
+      "recorded_at": "2026-12-15T02:01:14.440604+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/companions-of-the-oasis.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/companions-of-the-oasis/companions-of-the-oasis_take2.mp4",
+      "size_mb": 1.34,
+      "recorded_at": "2026-12-15T02:01:48.726634+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "lantern-labyrinth",
+  "title": "Lantern Labyrinth",
+  "url": "https://cleanarcade.com/games/lantern-labyrinth.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/lantern-labyrinth.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/lantern-labyrinth/lantern-labyrinth_take1.mp4",
+      "size_mb": 0.69,
+      "recorded_at": "2026-12-15T02:06:19.047540+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/lantern-labyrinth.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/lantern-labyrinth/lantern-labyrinth_take2.mp4",
+      "size_mb": 0.61,
+      "recorded_at": "2026-12-15T02:06:55.517220+00:00"
+    }
+  ]
+}

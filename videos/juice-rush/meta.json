@@ -1,0 +1,23 @@
+{
+  "slug": "juice-rush",
+  "title": "Juice Rush",
+  "url": "https://cleanarcade.com/games/juice-rush.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/juice-rush.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/juice-rush/juice-rush_take1.mp4",
+      "size_mb": 0.04,
+      "recorded_at": "2026-12-15T02:04:28.026894+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/juice-rush.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/juice-rush/juice-rush_take2.mp4",
+      "size_mb": 0.06,
+      "recorded_at": "2026-12-15T02:06:22.039688+00:00"
+    }
+  ]
+}

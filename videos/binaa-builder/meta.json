@@ -1,0 +1,23 @@
+{
+  "slug": "binaa-builder",
+  "title": "Binaa Builder",
+  "url": "https://cleanarcade.com/games/binaa-builder.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/binaa-builder.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/binaa-builder/binaa-builder_take1.mp4",
+      "size_mb": 0.98,
+      "recorded_at": "2026-12-15T01:55:02.412724+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/binaa-builder.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/binaa-builder/binaa-builder_take2.mp4",
+      "size_mb": 0.93,
+      "recorded_at": "2026-12-15T01:55:41.899061+00:00"
+    }
+  ]
+}

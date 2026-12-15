@@ -1,0 +1,23 @@
+{
+  "slug": "track-sprint",
+  "title": "Track Sprint",
+  "url": "https://cleanarcade.com/games/track-sprint.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/track-sprint.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/track-sprint/track-sprint_take1.mp4",
+      "size_mb": 2.89,
+      "recorded_at": "2026-12-15T02:13:36.350334+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/track-sprint.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/track-sprint/track-sprint_take2.mp4",
+      "size_mb": 3.16,
+      "recorded_at": "2026-12-15T02:16:02.280451+00:00"
+    }
+  ]
+}

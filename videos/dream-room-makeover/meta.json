@@ -1,0 +1,23 @@
+{
+  "slug": "dream-room-makeover",
+  "title": "Dream Room Makeover",
+  "url": "https://cleanarcade.com/games/dream-room-makeover.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/dream-room-makeover.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/dream-room-makeover/dream-room-makeover_take1.mp4",
+      "size_mb": 0.49,
+      "recorded_at": "2026-12-15T02:02:20.389538+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/dream-room-makeover.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/dream-room-makeover/dream-room-makeover_take2.mp4",
+      "size_mb": 0.18,
+      "recorded_at": "2026-12-15T02:02:52.673365+00:00"
+    }
+  ]
+}

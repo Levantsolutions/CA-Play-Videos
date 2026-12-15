@@ -1,0 +1,23 @@
+{
+  "slug": "bouquet-boutique",
+  "title": "Bouquet Boutique",
+  "url": "https://cleanarcade.com/games/bouquet-boutique.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/bouquet-boutique.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/bouquet-boutique/bouquet-boutique_take1.mp4",
+      "size_mb": 0.35,
+      "recorded_at": "2026-12-15T01:56:54.108545+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/bouquet-boutique.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/bouquet-boutique/bouquet-boutique_take2.mp4",
+      "size_mb": 0.33,
+      "recorded_at": "2026-12-15T01:57:29.046116+00:00"
+    }
+  ]
+}

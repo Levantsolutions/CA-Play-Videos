@@ -1,0 +1,23 @@
+{
+  "slug": "guess-the-country",
+  "title": "Guess The Country",
+  "url": "https://cleanarcade.com/games/guess-the-country.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/guess-the-country.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/guess-the-country/guess-the-country_take1.mp4",
+      "size_mb": 0.27,
+      "recorded_at": "2026-12-15T02:03:23.873219+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/guess-the-country.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/guess-the-country/guess-the-country_take2.mp4",
+      "size_mb": 0.38,
+      "recorded_at": "2026-12-15T02:03:54.913693+00:00"
+    }
+  ]
+}

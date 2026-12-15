@@ -1,0 +1,23 @@
+{
+  "slug": "zareefs-safari-snapshots",
+  "title": "Zareefs Safari Snapshots",
+  "url": "https://cleanarcade.com/games/zareefs-safari-snapshots.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/zareefs-safari-snapshots.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/zareefs-safari-snapshots/zareefs-safari-snapshots_take1.mp4",
+      "size_mb": 0.3,
+      "recorded_at": "2026-12-15T02:15:51.606463+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/zareefs-safari-snapshots.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/zareefs-safari-snapshots/zareefs-safari-snapshots_take2.mp4",
+      "size_mb": 0.61,
+      "recorded_at": "2026-12-15T02:16:46.130904+00:00"
+    }
+  ]
+}

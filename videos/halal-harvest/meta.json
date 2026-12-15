@@ -1,0 +1,23 @@
+{
+  "slug": "halal-harvest",
+  "title": "Halal Harvest",
+  "url": "https://cleanarcade.com/games/halal-harvest.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/halal-harvest.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/halal-harvest/halal-harvest_take1.mp4",
+      "size_mb": 0.21,
+      "recorded_at": "2026-12-15T02:03:23.253075+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/halal-harvest.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/halal-harvest/halal-harvest_take2.mp4",
+      "size_mb": 0.36,
+      "recorded_at": "2026-12-15T02:04:53.674273+00:00"
+    }
+  ]
+}

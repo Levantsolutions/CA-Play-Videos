@@ -1,0 +1,23 @@
+{
+  "slug": "color-flask",
+  "title": "Color Flask",
+  "url": "https://cleanarcade.com/games/color-flask.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/color-flask.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/color-flask/color-flask_take1.mp4",
+      "size_mb": 0.12,
+      "recorded_at": "2026-12-15T01:58:06.039636+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/color-flask.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/color-flask/color-flask_take2.mp4",
+      "size_mb": 0.11,
+      "recorded_at": "2026-12-15T01:59:33.804509+00:00"
+    }
+  ]
+}

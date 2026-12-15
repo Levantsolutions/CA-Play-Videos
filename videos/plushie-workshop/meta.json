@@ -1,0 +1,23 @@
+{
+  "slug": "plushie-workshop",
+  "title": "Hi! I’m Wafi. Let’s play Plushie Workshop!Today’s pick",
+  "url": "https://cleanarcade.com/games/plushie-workshop.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/plushie-workshop.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/plushie-workshop/plushie-workshop_take1.mp4",
+      "size_mb": 0.29,
+      "recorded_at": "2026-12-15T02:09:12.822346+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/plushie-workshop.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/plushie-workshop/plushie-workshop_take2.mp4",
+      "size_mb": 0.48,
+      "recorded_at": "2026-12-15T02:09:46.232771+00:00"
+    }
+  ]
+}

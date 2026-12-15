@@ -1,0 +1,23 @@
+{
+  "slug": "nafs-protector",
+  "title": "Nafs Protector",
+  "url": "https://cleanarcade.com/games/nafs-protector.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/nafs-protector.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/nafs-protector/nafs-protector_take1.mp4",
+      "size_mb": 0.35,
+      "recorded_at": "2026-12-15T02:07:28.215595+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/nafs-protector.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/nafs-protector/nafs-protector_take2.mp4",
+      "size_mb": 0.42,
+      "recorded_at": "2026-12-15T02:08:00.542465+00:00"
+    }
+  ]
+}

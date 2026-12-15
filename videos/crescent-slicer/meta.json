@@ -1,0 +1,23 @@
+{
+  "slug": "crescent-slicer",
+  "title": "Crescent Slicer",
+  "url": "https://cleanarcade.com/games/crescent-slicer.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/crescent-slicer.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/crescent-slicer/crescent-slicer_take1.mp4",
+      "size_mb": 0.06,
+      "recorded_at": "2026-12-15T01:57:25.325723+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/crescent-slicer.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/crescent-slicer/crescent-slicer_take2.mp4",
+      "size_mb": 0.06,
+      "recorded_at": "2026-12-15T01:59:11.635526+00:00"
+    }
+  ]
+}

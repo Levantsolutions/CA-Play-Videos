@@ -1,0 +1,23 @@
+{
+  "slug": "thaljis-snowy-slopes",
+  "title": "Thaljis Snowy Slopes",
+  "url": "https://cleanarcade.com/games/thaljis-snowy-slopes.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/thaljis-snowy-slopes.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/thaljis-snowy-slopes/thaljis-snowy-slopes_take1.mp4",
+      "size_mb": 0.5,
+      "recorded_at": "2026-12-15T02:28:23.559871+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/thaljis-snowy-slopes.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/thaljis-snowy-slopes/thaljis-snowy-slopes_take2.mp4",
+      "size_mb": 0.31,
+      "recorded_at": "2026-12-15T02:29:17.824462+00:00"
+    }
+  ]
+}

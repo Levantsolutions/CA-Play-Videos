@@ -1,0 +1,23 @@
+{
+  "slug": "name-and-letter",
+  "title": "Name And Letter",
+  "url": "https://cleanarcade.com/games/name-and-letter.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/name-and-letter.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/name-and-letter/name-and-letter_take1.mp4",
+      "size_mb": 0.23,
+      "recorded_at": "2026-12-15T02:05:59.245291+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/name-and-letter.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/name-and-letter/name-and-letter_take2.mp4",
+      "size_mb": 0.28,
+      "recorded_at": "2026-12-15T02:06:31.008137+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "striker-star",
+  "title": "Striker Star",
+  "url": "https://cleanarcade.com/games/striker-star.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/striker-star.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/striker-star/striker-star_take1.mp4",
+      "size_mb": 0.1,
+      "recorded_at": "2026-12-15T02:13:20.576571+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/striker-star.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/striker-star/striker-star_take2.mp4",
+      "size_mb": 0.16,
+      "recorded_at": "2026-12-15T02:15:03.953135+00:00"
+    }
+  ]
+}

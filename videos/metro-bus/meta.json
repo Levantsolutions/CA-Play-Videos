@@ -1,0 +1,23 @@
+{
+  "slug": "metro-bus",
+  "title": "Metro Bus",
+  "url": "https://cleanarcade.com/games/metro-bus.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/metro-bus.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/metro-bus/metro-bus_take1.mp4",
+      "size_mb": 1.81,
+      "recorded_at": "2026-12-15T02:11:06.581905+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/metro-bus.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/metro-bus/metro-bus_take2.mp4",
+      "size_mb": 3.46,
+      "recorded_at": "2026-12-15T02:14:20.027279+00:00"
+    }
+  ]
+}

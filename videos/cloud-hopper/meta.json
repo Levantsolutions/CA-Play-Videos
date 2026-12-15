@@ -1,0 +1,23 @@
+{
+  "slug": "cloud-hopper",
+  "title": "Cloud Hopper",
+  "url": "https://cleanarcade.com/games/cloud-hopper.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/cloud-hopper.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/cloud-hopper/cloud-hopper_take1.mp4",
+      "size_mb": 0.15,
+      "recorded_at": "2026-12-15T01:58:15.088174+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/cloud-hopper.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/cloud-hopper/cloud-hopper_take2.mp4",
+      "size_mb": 0.1,
+      "recorded_at": "2026-12-15T01:59:05.807127+00:00"
+    }
+  ]
+}

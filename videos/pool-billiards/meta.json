@@ -1,0 +1,23 @@
+{
+  "slug": "pool-billiards",
+  "title": "Pool Billiards",
+  "url": "https://cleanarcade.com/games/pool-billiards.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/pool-billiards.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/pool-billiards/pool-billiards_take1.mp4",
+      "size_mb": 0.32,
+      "recorded_at": "2026-12-15T02:14:53.854978+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/pool-billiards.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/pool-billiards/pool-billiards_take2.mp4",
+      "size_mb": 0.37,
+      "recorded_at": "2026-12-15T02:15:26.868512+00:00"
+    }
+  ]
+}

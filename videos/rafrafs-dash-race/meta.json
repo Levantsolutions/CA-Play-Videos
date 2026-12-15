@@ -1,0 +1,23 @@
+{
+  "slug": "rafrafs-dash-race",
+  "title": "Rafrafs Dash Race",
+  "url": "https://cleanarcade.com/games/rafrafs-dash-race.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/rafrafs-dash-race.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/rafrafs-dash-race/rafrafs-dash-race_take1.mp4",
+      "size_mb": 0.63,
+      "recorded_at": "2026-12-15T02:08:47.093784+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/rafrafs-dash-race.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/rafrafs-dash-race/rafrafs-dash-race_take2.mp4",
+      "size_mb": 0.54,
+      "recorded_at": "2026-12-15T02:09:21.596486+00:00"
+    }
+  ]
+}

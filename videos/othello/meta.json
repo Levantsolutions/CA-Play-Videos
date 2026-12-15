@@ -1,0 +1,23 @@
+{
+  "slug": "othello",
+  "title": "Othello",
+  "url": "https://cleanarcade.com/games/othello.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/othello.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/othello/othello_take1.mp4",
+      "size_mb": 0.6,
+      "recorded_at": "2026-12-15T02:20:32.663320+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/othello.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/othello/othello_take2.mp4",
+      "size_mb": 0.33,
+      "recorded_at": "2026-12-15T02:21:07.330121+00:00"
+    }
+  ]
+}

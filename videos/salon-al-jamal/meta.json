@@ -1,0 +1,23 @@
+{
+  "slug": "salon-al-jamal",
+  "title": "Salon Al Jamal",
+  "url": "https://cleanarcade.com/games/salon-al-jamal.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/salon-al-jamal.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/salon-al-jamal/salon-al-jamal_take1.mp4",
+      "size_mb": 0.17,
+      "recorded_at": "2026-12-15T02:22:36.191895+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/salon-al-jamal.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/salon-al-jamal/salon-al-jamal_take2.mp4",
+      "size_mb": 0.2,
+      "recorded_at": "2026-12-15T02:25:21.351043+00:00"
+    }
+  ]
+}

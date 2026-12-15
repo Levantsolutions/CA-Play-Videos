@@ -1,0 +1,23 @@
+{
+  "slug": "tic-tac-toe",
+  "title": "Tic Tac Toe",
+  "url": "https://cleanarcade.com/games/tic-tac-toe.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/tic-tac-toe.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/tic-tac-toe/tic-tac-toe_take1.mp4",
+      "size_mb": 0.15,
+      "recorded_at": "2026-12-15T02:21:26.216869+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/tic-tac-toe.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/tic-tac-toe/tic-tac-toe_take2.mp4",
+      "size_mb": 0.32,
+      "recorded_at": "2026-12-15T02:22:08.530779+00:00"
+    }
+  ]
+}

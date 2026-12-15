@@ -1,0 +1,23 @@
+{
+  "slug": "barakah-souq-rush",
+  "title": "Barakah Souq Rush",
+  "url": "https://cleanarcade.com/games/barakah-souq-rush.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/barakah-souq-rush.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/barakah-souq-rush/barakah-souq-rush_take1.mp4",
+      "size_mb": 0.19,
+      "recorded_at": "2026-12-15T01:55:02.700361+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/barakah-souq-rush.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/barakah-souq-rush/barakah-souq-rush_take2.mp4",
+      "size_mb": 0.2,
+      "recorded_at": "2026-12-15T01:55:59.755587+00:00"
+    }
+  ]
+}

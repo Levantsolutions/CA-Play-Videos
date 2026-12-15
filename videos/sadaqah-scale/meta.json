@@ -1,0 +1,23 @@
+{
+  "slug": "sadaqah-scale",
+  "title": "Sadaqah Scale",
+  "url": "https://cleanarcade.com/games/sadaqah-scale.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/sadaqah-scale.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/sadaqah-scale/sadaqah-scale_take1.mp4",
+      "size_mb": 0.28,
+      "recorded_at": "2026-12-15T02:08:30.350833+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/sadaqah-scale.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/sadaqah-scale/sadaqah-scale_take2.mp4",
+      "size_mb": 0.33,
+      "recorded_at": "2026-12-15T02:09:05.099339+00:00"
+    }
+  ]
+}

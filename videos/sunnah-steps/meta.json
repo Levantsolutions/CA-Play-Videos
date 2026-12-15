@@ -1,0 +1,23 @@
+{
+  "slug": "sunnah-steps",
+  "title": "Sunnah Steps",
+  "url": "https://cleanarcade.com/games/sunnah-steps.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/sunnah-steps.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/sunnah-steps/sunnah-steps_take1.mp4",
+      "size_mb": 0.33,
+      "recorded_at": "2026-12-15T02:14:52.282754+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/sunnah-steps.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/sunnah-steps/sunnah-steps_take2.mp4",
+      "size_mb": 0.29,
+      "recorded_at": "2026-12-15T02:15:26.579004+00:00"
+    }
+  ]
+}

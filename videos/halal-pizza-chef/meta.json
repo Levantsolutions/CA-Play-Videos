@@ -1,0 +1,23 @@
+{
+  "slug": "halal-pizza-chef",
+  "title": "Halal Pizza Chef",
+  "url": "https://cleanarcade.com/games/halal-pizza-chef.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/halal-pizza-chef.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/halal-pizza-chef/halal-pizza-chef_take1.mp4",
+      "size_mb": 0.46,
+      "recorded_at": "2026-12-15T02:05:04.453609+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/halal-pizza-chef.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/halal-pizza-chef/halal-pizza-chef_take2.mp4",
+      "size_mb": 0.49,
+      "recorded_at": "2026-12-15T02:06:02.195378+00:00"
+    }
+  ]
+}

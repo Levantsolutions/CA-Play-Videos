@@ -1,0 +1,23 @@
+{
+  "slug": "lantern-drop",
+  "title": "Lantern Drop",
+  "url": "https://cleanarcade.com/games/lantern-drop.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/lantern-drop.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/lantern-drop/lantern-drop_take1.mp4",
+      "size_mb": 0.1,
+      "recorded_at": "2026-12-15T02:06:42.468651+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/lantern-drop.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/lantern-drop/lantern-drop_take2.mp4",
+      "size_mb": 0.06,
+      "recorded_at": "2026-12-15T02:08:24.498822+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "sadaqah-slingshot",
+  "title": "Sadaqah Slingshot",
+  "url": "https://cleanarcade.com/games/sadaqah-slingshot.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/sadaqah-slingshot.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/sadaqah-slingshot/sadaqah-slingshot_take1.mp4",
+      "size_mb": 0.45,
+      "recorded_at": "2026-12-15T02:10:34.155455+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/sadaqah-slingshot.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/sadaqah-slingshot/sadaqah-slingshot_take2.mp4",
+      "size_mb": 0.21,
+      "recorded_at": "2026-12-15T02:11:42.683502+00:00"
+    }
+  ]
+}

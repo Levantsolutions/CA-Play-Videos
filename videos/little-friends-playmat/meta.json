@@ -1,0 +1,23 @@
+{
+  "slug": "little-friends-playmat",
+  "title": "Little Friends Playmat",
+  "url": "https://cleanarcade.com/games/little-friends-playmat.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/little-friends-playmat.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/little-friends-playmat/little-friends-playmat_take1.mp4",
+      "size_mb": 0.18,
+      "recorded_at": "2026-12-15T02:03:43.211843+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/little-friends-playmat.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/little-friends-playmat/little-friends-playmat_take2.mp4",
+      "size_mb": 0.21,
+      "recorded_at": "2026-12-15T02:04:52.579513+00:00"
+    }
+  ]
+}

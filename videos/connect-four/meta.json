@@ -1,0 +1,23 @@
+{
+  "slug": "connect-four",
+  "title": "Connect Four",
+  "url": "https://cleanarcade.com/games/connect-four.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/connect-four.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/connect-four/connect-four_take1.mp4",
+      "size_mb": 0.44,
+      "recorded_at": "2026-12-15T01:58:36.211783+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/connect-four.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/connect-four/connect-four_take2.mp4",
+      "size_mb": 0.32,
+      "recorded_at": "2026-12-15T01:59:09.010344+00:00"
+    }
+  ]
+}

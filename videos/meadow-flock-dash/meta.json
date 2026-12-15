@@ -1,0 +1,23 @@
+{
+  "slug": "meadow-flock-dash",
+  "title": "Meadow Flock Dash",
+  "url": "https://cleanarcade.com/games/meadow-flock-dash.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/meadow-flock-dash.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/meadow-flock-dash/meadow-flock-dash_take1.mp4",
+      "size_mb": 0.09,
+      "recorded_at": "2026-12-15T02:18:32.984738+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/meadow-flock-dash.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/meadow-flock-dash/meadow-flock-dash_take2.mp4",
+      "size_mb": 0.1,
+      "recorded_at": "2026-12-15T02:19:32.094911+00:00"
+    }
+  ]
+}

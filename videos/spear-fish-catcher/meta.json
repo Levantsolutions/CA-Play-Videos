@@ -1,0 +1,23 @@
+{
+  "slug": "spear-fish-catcher",
+  "title": "Spear Fish Catcher",
+  "url": "https://cleanarcade.com/games/spear-fish-catcher.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/spear-fish-catcher.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/spear-fish-catcher/spear-fish-catcher_take1.mp4",
+      "size_mb": 0.74,
+      "recorded_at": "2026-12-15T02:11:37.985548+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/spear-fish-catcher.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/spear-fish-catcher/spear-fish-catcher_take2.mp4",
+      "size_mb": 0.61,
+      "recorded_at": "2026-12-15T02:12:54.399792+00:00"
+    }
+  ]
+}

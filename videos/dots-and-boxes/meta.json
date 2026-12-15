@@ -1,0 +1,23 @@
+{
+  "slug": "dots-and-boxes",
+  "title": "Dots And Boxes",
+  "url": "https://cleanarcade.com/games/dots-and-boxes.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/dots-and-boxes.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/dots-and-boxes/dots-and-boxes_take1.mp4",
+      "size_mb": 0.49,
+      "recorded_at": "2026-12-15T02:02:23.529067+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/dots-and-boxes.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/dots-and-boxes/dots-and-boxes_take2.mp4",
+      "size_mb": 0.3,
+      "recorded_at": "2026-12-15T02:02:57.757186+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "fruit-slice-fun",
+  "title": "Fruit Slice Fun",
+  "url": "https://cleanarcade.com/games/fruit-slice-fun.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/fruit-slice-fun.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/fruit-slice-fun/fruit-slice-fun_take1.mp4",
+      "size_mb": 0.12,
+      "recorded_at": "2026-12-15T02:08:13.204164+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/fruit-slice-fun.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/fruit-slice-fun/fruit-slice-fun_take2.mp4",
+      "size_mb": 0.15,
+      "recorded_at": "2026-12-15T02:11:14.528058+00:00"
+    }
+  ]
+}

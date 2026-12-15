@@ -1,0 +1,23 @@
+{
+  "slug": "rooftop-tennis",
+  "title": "Rooftop Tennis",
+  "url": "https://cleanarcade.com/games/rooftop-tennis.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/rooftop-tennis.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/rooftop-tennis/rooftop-tennis_take1.mp4",
+      "size_mb": 1.18,
+      "recorded_at": "2026-12-15T02:10:39.170803+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/rooftop-tennis.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/rooftop-tennis/rooftop-tennis_take2.mp4",
+      "size_mb": 1.26,
+      "recorded_at": "2026-12-15T02:13:15.433457+00:00"
+    }
+  ]
+}

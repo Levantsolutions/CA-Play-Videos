@@ -1,0 +1,23 @@
+{
+  "slug": "tawla-backgammon",
+  "title": "Tawla Backgammon",
+  "url": "https://cleanarcade.com/games/tawla-backgammon.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/tawla-backgammon.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/tawla-backgammon/tawla-backgammon_take1.mp4",
+      "size_mb": 0.25,
+      "recorded_at": "2026-12-15T02:14:09.900197+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/tawla-backgammon.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/tawla-backgammon/tawla-backgammon_take2.mp4",
+      "size_mb": 0.36,
+      "recorded_at": "2026-12-15T02:14:43.450470+00:00"
+    }
+  ]
+}

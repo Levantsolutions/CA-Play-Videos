@@ -1,0 +1,23 @@
+{
+  "slug": "critter-band",
+  "title": "Critter Band",
+  "url": "https://cleanarcade.com/games/critter-band.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/critter-band.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/critter-band/critter-band_take1.mp4",
+      "size_mb": 0.11,
+      "recorded_at": "2026-12-15T02:04:40.055121+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/critter-band.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/critter-band/critter-band_take2.mp4",
+      "size_mb": 0.08,
+      "recorded_at": "2026-12-15T02:05:58.480144+00:00"
+    }
+  ]
+}

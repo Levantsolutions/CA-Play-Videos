@@ -1,0 +1,23 @@
+{
+  "slug": "giggle-canvas",
+  "title": "Giggle Canvas",
+  "url": "https://cleanarcade.com/games/giggle-canvas.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/giggle-canvas.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/giggle-canvas/giggle-canvas_take1.mp4",
+      "size_mb": 0.19,
+      "recorded_at": "2026-12-15T02:01:23.829931+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/giggle-canvas.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/giggle-canvas/giggle-canvas_take2.mp4",
+      "size_mb": 0.19,
+      "recorded_at": "2026-12-15T02:02:03.992490+00:00"
+    }
+  ]
+}

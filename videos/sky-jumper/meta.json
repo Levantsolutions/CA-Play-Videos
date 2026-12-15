@@ -1,0 +1,23 @@
+{
+  "slug": "sky-jumper",
+  "title": "Sky Jumper",
+  "url": "https://cleanarcade.com/games/sky-jumper.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/sky-jumper.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/sky-jumper/sky-jumper_take1.mp4",
+      "size_mb": 0.13,
+      "recorded_at": "2026-12-15T02:10:11.921016+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/sky-jumper.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/sky-jumper/sky-jumper_take2.mp4",
+      "size_mb": 0.15,
+      "recorded_at": "2026-12-15T02:13:09.553913+00:00"
+    }
+  ]
+}

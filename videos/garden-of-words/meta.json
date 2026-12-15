@@ -1,0 +1,23 @@
+{
+  "slug": "garden-of-words",
+  "title": "Garden Of Words",
+  "url": "https://cleanarcade.com/games/garden-of-words.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/garden-of-words.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/garden-of-words/garden-of-words_take1.mp4",
+      "size_mb": 0.25,
+      "recorded_at": "2026-12-15T02:01:09.463119+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/garden-of-words.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/garden-of-words/garden-of-words_take2.mp4",
+      "size_mb": 0.29,
+      "recorded_at": "2026-12-15T02:01:42.122211+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "jannah-gardens",
+  "title": "Jannah Gardens",
+  "url": "https://cleanarcade.com/games/jannah-gardens.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/jannah-gardens.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/jannah-gardens/jannah-gardens_take1.mp4",
+      "size_mb": 1.64,
+      "recorded_at": "2026-12-15T02:06:52.153838+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/jannah-gardens.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/jannah-gardens/jannah-gardens_take2.mp4",
+      "size_mb": 1.55,
+      "recorded_at": "2026-12-15T02:07:27.554077+00:00"
+    }
+  ]
+}

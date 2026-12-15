@@ -1,0 +1,23 @@
+{
+  "slug": "space-fighter",
+  "title": "Space Fighter",
+  "url": "https://cleanarcade.com/games/space-fighter.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/space-fighter.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/space-fighter/space-fighter_take1.mp4",
+      "size_mb": 0.15,
+      "recorded_at": "2026-12-15T02:20:00.125118+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/space-fighter.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/space-fighter/space-fighter_take2.mp4",
+      "size_mb": 0.17,
+      "recorded_at": "2026-12-15T02:24:59.262892+00:00"
+    }
+  ]
+}

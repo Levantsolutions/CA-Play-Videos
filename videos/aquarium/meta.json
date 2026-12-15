@@ -1,0 +1,23 @@
+{
+  "slug": "aquarium",
+  "title": "Aquarium",
+  "url": "https://cleanarcade.com/games/aquarium.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/aquarium.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/aquarium/aquarium_take1.mp4",
+      "size_mb": 0.32,
+      "recorded_at": "2026-12-15T01:55:21.284147+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/aquarium.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/aquarium/aquarium_take2.mp4",
+      "size_mb": 0.23,
+      "recorded_at": "2026-12-15T01:55:59.711518+00:00"
+    }
+  ]
+}

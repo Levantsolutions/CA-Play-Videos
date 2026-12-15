@@ -1,0 +1,23 @@
+{
+  "slug": "hidden-giggles",
+  "title": "Hidden Giggles",
+  "url": "https://cleanarcade.com/games/hidden-giggles.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/hidden-giggles.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/hidden-giggles/hidden-giggles_take1.mp4",
+      "size_mb": 0.11,
+      "recorded_at": "2026-12-15T02:02:03.290921+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/hidden-giggles.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/hidden-giggles/hidden-giggles_take2.mp4",
+      "size_mb": 0.13,
+      "recorded_at": "2026-12-15T02:02:59.963963+00:00"
+    }
+  ]
+}

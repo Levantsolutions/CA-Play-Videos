@@ -1,0 +1,23 @@
+{
+  "slug": "x",
+  "title": "X",
+  "url": "https://cleanarcade.com/games/x.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/x.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/x/x_take1.mp4",
+      "size_mb": 0.16,
+      "recorded_at": "2026-12-15T02:15:15.747483+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/x.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/x/x_take2.mp4",
+      "size_mb": 0.17,
+      "recorded_at": "2026-12-15T02:15:47.684768+00:00"
+    }
+  ]
+}

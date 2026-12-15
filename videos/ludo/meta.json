@@ -1,0 +1,23 @@
+{
+  "slug": "ludo",
+  "title": "Ludo",
+  "url": "https://cleanarcade.com/games/ludo.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/ludo.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/ludo/ludo_take1.mp4",
+      "size_mb": 0.38,
+      "recorded_at": "2026-12-15T02:06:11.592557+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/ludo.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/ludo/ludo_take2.mp4",
+      "size_mb": 0.53,
+      "recorded_at": "2026-12-15T02:06:47.821153+00:00"
+    }
+  ]
+}

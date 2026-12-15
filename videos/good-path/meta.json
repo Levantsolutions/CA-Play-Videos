@@ -1,0 +1,23 @@
+{
+  "slug": "good-path",
+  "title": "Good Path",
+  "url": "https://cleanarcade.com/games/good-path.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/good-path.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/good-path/good-path_take1.mp4",
+      "size_mb": 0.3,
+      "recorded_at": "2026-12-15T02:03:32.101290+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/good-path.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/good-path/good-path_take2.mp4",
+      "size_mb": 0.29,
+      "recorded_at": "2026-12-15T02:04:05.975690+00:00"
+    }
+  ]
+}

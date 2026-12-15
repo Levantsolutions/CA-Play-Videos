@@ -1,0 +1,23 @@
+{
+  "slug": "halal-candy-crane",
+  "title": "Halal Candy Crane",
+  "url": "https://cleanarcade.com/games/halal-candy-crane.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/halal-candy-crane.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/halal-candy-crane/halal-candy-crane_take1.mp4",
+      "size_mb": 0.17,
+      "recorded_at": "2026-12-15T02:02:35.774226+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/halal-candy-crane.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/halal-candy-crane/halal-candy-crane_take2.mp4",
+      "size_mb": 0.23,
+      "recorded_at": "2026-12-15T02:04:55.646517+00:00"
+    }
+  ]
+}

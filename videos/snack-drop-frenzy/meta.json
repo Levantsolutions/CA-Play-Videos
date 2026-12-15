@@ -1,0 +1,23 @@
+{
+  "slug": "snack-drop-frenzy",
+  "title": "Snack Drop Frenzy",
+  "url": "https://cleanarcade.com/games/snack-drop-frenzy.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/snack-drop-frenzy.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/snack-drop-frenzy/snack-drop-frenzy_take1.mp4",
+      "size_mb": 0.23,
+      "recorded_at": "2026-12-15T02:10:11.635464+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/snack-drop-frenzy.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/snack-drop-frenzy/snack-drop-frenzy_take2.mp4",
+      "size_mb": 0.11,
+      "recorded_at": "2026-12-15T02:11:49.567667+00:00"
+    }
+  ]
+}

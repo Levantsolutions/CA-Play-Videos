@@ -1,0 +1,23 @@
+{
+  "slug": "oasis-aviary-rescue",
+  "title": "Oasis Aviary Rescue",
+  "url": "https://cleanarcade.com/games/oasis-aviary-rescue.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/oasis-aviary-rescue.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/oasis-aviary-rescue/oasis-aviary-rescue_take1.mp4",
+      "size_mb": 2.09,
+      "recorded_at": "2026-12-15T02:06:53.920435+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/oasis-aviary-rescue.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/oasis-aviary-rescue/oasis-aviary-rescue_take2.mp4",
+      "size_mb": 2.23,
+      "recorded_at": "2026-12-15T02:08:08.645713+00:00"
+    }
+  ]
+}

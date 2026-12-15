@@ -1,0 +1,23 @@
+{
+  "slug": "wadi-rider",
+  "title": "Wadi Rider",
+  "url": "https://cleanarcade.com/games/wadi-rider.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/wadi-rider.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/wadi-rider/wadi-rider_take1.mp4",
+      "size_mb": 0.16,
+      "recorded_at": "2026-12-15T02:16:40.259661+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/wadi-rider.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/wadi-rider/wadi-rider_take2.mp4",
+      "size_mb": 0.11,
+      "recorded_at": "2026-12-15T02:19:17.269945+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "hakawis-story-studio",
+  "title": "Hakawis Story Studio",
+  "url": "https://cleanarcade.com/games/hakawis-story-studio.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/hakawis-story-studio.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/hakawis-story-studio/hakawis-story-studio_take1.mp4",
+      "size_mb": 0.76,
+      "recorded_at": "2026-12-15T02:04:11.427280+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/hakawis-story-studio.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/hakawis-story-studio/hakawis-story-studio_take2.mp4",
+      "size_mb": 0.32,
+      "recorded_at": "2026-12-15T02:04:45.864496+00:00"
+    }
+  ]
+}

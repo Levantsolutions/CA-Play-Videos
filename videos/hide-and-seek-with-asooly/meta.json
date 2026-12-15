@@ -1,0 +1,23 @@
+{
+  "slug": "hide-and-seek-with-asooly",
+  "title": "Hide And Seek With Asooly",
+  "url": "https://cleanarcade.com/games/hide-and-seek-with-asooly.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/hide-and-seek-with-asooly.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/hide-and-seek-with-asooly/hide-and-seek-with-asooly_take1.mp4",
+      "size_mb": 0.35,
+      "recorded_at": "2026-12-15T02:04:59.939838+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/hide-and-seek-with-asooly.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/hide-and-seek-with-asooly/hide-and-seek-with-asooly_take2.mp4",
+      "size_mb": 0.46,
+      "recorded_at": "2026-12-15T02:05:35.976484+00:00"
+    }
+  ]
+}

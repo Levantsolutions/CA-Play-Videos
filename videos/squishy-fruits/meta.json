@@ -1,0 +1,23 @@
+{
+  "slug": "squishy-fruits",
+  "title": "Squishy Fruits",
+  "url": "https://cleanarcade.com/games/squishy-fruits.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/squishy-fruits.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/squishy-fruits/squishy-fruits_take1.mp4",
+      "size_mb": 0.14,
+      "recorded_at": "2026-12-15T02:15:16.469057+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/squishy-fruits.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/squishy-fruits/squishy-fruits_take2.mp4",
+      "size_mb": 0.12,
+      "recorded_at": "2026-12-15T02:16:21.832423+00:00"
+    }
+  ]
+}

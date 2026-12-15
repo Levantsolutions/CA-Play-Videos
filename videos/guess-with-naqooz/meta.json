@@ -1,0 +1,23 @@
+{
+  "slug": "guess-with-naqooz",
+  "title": "Guess With Naqooz",
+  "url": "https://cleanarcade.com/games/guess-with-naqooz.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/guess-with-naqooz.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/guess-with-naqooz/guess-with-naqooz_take1.mp4",
+      "size_mb": 0.93,
+      "recorded_at": "2026-12-15T02:00:51.188777+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/guess-with-naqooz.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/guess-with-naqooz/guess-with-naqooz_take2.mp4",
+      "size_mb": 0.41,
+      "recorded_at": "2026-12-15T02:01:26.296633+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "sanads-bridge-builders",
+  "title": "Sanads Bridge Builders",
+  "url": "https://cleanarcade.com/games/sanads-bridge-builders.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/sanads-bridge-builders.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/sanads-bridge-builders/sanads-bridge-builders_take1.mp4",
+      "size_mb": 0.46,
+      "recorded_at": "2026-12-15T02:10:23.943881+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/sanads-bridge-builders.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/sanads-bridge-builders/sanads-bridge-builders_take2.mp4",
+      "size_mb": 0.42,
+      "recorded_at": "2026-12-15T02:10:56.010863+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "shallals-dhow-regatta",
+  "title": "Shallals Dhow Regatta",
+  "url": "https://cleanarcade.com/games/shallals-dhow-regatta.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/shallals-dhow-regatta.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/shallals-dhow-regatta/shallals-dhow-regatta_take1.mp4",
+      "size_mb": 0.49,
+      "recorded_at": "2026-12-15T02:16:40.218232+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/shallals-dhow-regatta.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/shallals-dhow-regatta/shallals-dhow-regatta_take2.mp4",
+      "size_mb": 0.75,
+      "recorded_at": "2026-12-15T02:18:03.381534+00:00"
+    }
+  ]
+}

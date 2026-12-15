@@ -1,0 +1,23 @@
+{
+  "slug": "shield-of-sabr",
+  "title": "Shield Of Sabr",
+  "url": "https://cleanarcade.com/games/shield-of-sabr.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/shield-of-sabr.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/shield-of-sabr/shield-of-sabr_take1.mp4",
+      "size_mb": 0.08,
+      "recorded_at": "2026-12-15T02:15:56.147103+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/shield-of-sabr.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/shield-of-sabr/shield-of-sabr_take2.mp4",
+      "size_mb": 0.08,
+      "recorded_at": "2026-12-15T02:16:51.586242+00:00"
+    }
+  ]
+}

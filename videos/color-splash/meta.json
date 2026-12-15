@@ -1,0 +1,23 @@
+{
+  "slug": "color-splash",
+  "title": "Color Splash",
+  "url": "https://cleanarcade.com/games/color-splash.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/color-splash.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/color-splash/color-splash_take1.mp4",
+      "size_mb": 0.12,
+      "recorded_at": "2026-12-15T01:58:12.245667+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/color-splash.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/color-splash/color-splash_take2.mp4",
+      "size_mb": 0.17,
+      "recorded_at": "2026-12-15T02:00:05.807275+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "souq-market",
+  "title": "Souq Market",
+  "url": "https://cleanarcade.com/games/souq-market.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/souq-market.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/souq-market/souq-market_take1.mp4",
+      "size_mb": 0.35,
+      "recorded_at": "2026-12-15T02:11:48.800987+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/souq-market.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/souq-market/souq-market_take2.mp4",
+      "size_mb": 0.3,
+      "recorded_at": "2026-12-15T02:13:05.794126+00:00"
+    }
+  ]
+}

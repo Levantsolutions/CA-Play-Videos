@@ -1,0 +1,23 @@
+{
+  "slug": "snakes-and-ladders",
+  "title": "Snakes And Ladders",
+  "url": "https://cleanarcade.com/games/snakes-and-ladders.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/snakes-and-ladders.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/snakes-and-ladders/snakes-and-ladders_take1.mp4",
+      "size_mb": 0.42,
+      "recorded_at": "2026-12-15T02:13:42.360313+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/snakes-and-ladders.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/snakes-and-ladders/snakes-and-ladders_take2.mp4",
+      "size_mb": 0.34,
+      "recorded_at": "2026-12-15T02:14:17.409022+00:00"
+    }
+  ]
+}

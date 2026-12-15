@@ -1,0 +1,23 @@
+{
+  "slug": "builders-of-the-ummah",
+  "title": "Builders Of The Ummah",
+  "url": "https://cleanarcade.com/games/builders-of-the-ummah.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/builders-of-the-ummah.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/builders-of-the-ummah/builders-of-the-ummah_take1.mp4",
+      "size_mb": 0.27,
+      "recorded_at": "2026-12-15T01:56:47.096018+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/builders-of-the-ummah.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/builders-of-the-ummah/builders-of-the-ummah_take2.mp4",
+      "size_mb": 0.32,
+      "recorded_at": "2026-12-15T01:57:20.361245+00:00"
+    }
+  ]
+}

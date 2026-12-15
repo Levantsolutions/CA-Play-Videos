@@ -1,0 +1,23 @@
+{
+  "slug": "metro-taxi",
+  "title": "Metro Taxi",
+  "url": "https://cleanarcade.com/games/metro-taxi.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/metro-taxi.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/metro-taxi/metro-taxi_take1.mp4",
+      "size_mb": 2.35,
+      "recorded_at": "2026-12-15T02:07:14.139230+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/metro-taxi.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/metro-taxi/metro-taxi_take2.mp4",
+      "size_mb": 1.92,
+      "recorded_at": "2026-12-15T02:08:12.939031+00:00"
+    }
+  ]
+}

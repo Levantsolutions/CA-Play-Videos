@@ -1,0 +1,23 @@
+{
+  "slug": "memory-match-zoo",
+  "title": "Memory Match Zoo",
+  "url": "https://cleanarcade.com/games/memory-match-zoo.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/memory-match-zoo.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/memory-match-zoo/memory-match-zoo_take1.mp4",
+      "size_mb": 0.27,
+      "recorded_at": "2026-12-15T02:08:03.819975+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/memory-match-zoo.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/memory-match-zoo/memory-match-zoo_take2.mp4",
+      "size_mb": 0.26,
+      "recorded_at": "2026-12-15T02:08:37.699443+00:00"
+    }
+  ]
+}

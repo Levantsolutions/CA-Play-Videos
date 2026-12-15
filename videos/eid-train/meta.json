@@ -1,0 +1,23 @@
+{
+  "slug": "eid-train",
+  "title": "Eid Train",
+  "url": "https://cleanarcade.com/games/eid-train.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/eid-train.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/eid-train/eid-train_take1.mp4",
+      "size_mb": 0.24,
+      "recorded_at": "2026-12-15T02:01:31.178827+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/eid-train.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/eid-train/eid-train_take2.mp4",
+      "size_mb": 0.2,
+      "recorded_at": "2026-12-15T02:02:04.024966+00:00"
+    }
+  ]
+}

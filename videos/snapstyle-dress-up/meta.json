@@ -1,0 +1,23 @@
+{
+  "slug": "snapstyle-dress-up",
+  "title": "Snapstyle Dress Up",
+  "url": "https://cleanarcade.com/games/snapstyle-dress-up.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/snapstyle-dress-up.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/snapstyle-dress-up/snapstyle-dress-up_take1.mp4",
+      "size_mb": 2.12,
+      "recorded_at": "2026-12-15T02:31:25.460884+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/snapstyle-dress-up.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/snapstyle-dress-up/snapstyle-dress-up_take2.mp4",
+      "size_mb": 2.53,
+      "recorded_at": "2026-12-15T02:38:12.741966+00:00"
+    }
+  ]
+}

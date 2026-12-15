@@ -1,0 +1,23 @@
+{
+  "slug": "eid-express",
+  "title": "Eid Express",
+  "url": "https://cleanarcade.com/games/eid-express.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/eid-express.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/eid-express/eid-express_take1.mp4",
+      "size_mb": 1.9,
+      "recorded_at": "2026-12-15T02:01:28.227297+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/eid-express.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/eid-express/eid-express_take2.mp4",
+      "size_mb": 2.12,
+      "recorded_at": "2026-12-15T02:02:17.735770+00:00"
+    }
+  ]
+}

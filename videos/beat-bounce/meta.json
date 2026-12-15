@@ -1,0 +1,23 @@
+{
+  "slug": "beat-bounce",
+  "title": "Beat Bounce",
+  "url": "https://cleanarcade.com/games/beat-bounce.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/beat-bounce.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/beat-bounce/beat-bounce_take1.mp4",
+      "size_mb": 0.08,
+      "recorded_at": "2026-12-15T01:55:03.000882+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/beat-bounce.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/beat-bounce/beat-bounce_take2.mp4",
+      "size_mb": 0.07,
+      "recorded_at": "2026-12-15T01:56:27.483562+00:00"
+    }
+  ]
+}

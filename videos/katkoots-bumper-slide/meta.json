@@ -1,0 +1,23 @@
+{
+  "slug": "katkoots-bumper-slide",
+  "title": "Katkoots Bumper Slide",
+  "url": "https://cleanarcade.com/games/katkoots-bumper-slide.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/katkoots-bumper-slide.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/katkoots-bumper-slide/katkoots-bumper-slide_take1.mp4",
+      "size_mb": 0.61,
+      "recorded_at": "2026-12-15T02:05:35.483217+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/katkoots-bumper-slide.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/katkoots-bumper-slide/katkoots-bumper-slide_take2.mp4",
+      "size_mb": 0.68,
+      "recorded_at": "2026-12-15T02:06:16.587969+00:00"
+    }
+  ]
+}

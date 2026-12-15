@@ -1,0 +1,23 @@
+{
+  "slug": "spin-the-wheel",
+  "title": "Spin The Wheel",
+  "url": "https://cleanarcade.com/games/spin-the-wheel.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/spin-the-wheel.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/spin-the-wheel/spin-the-wheel_take1.mp4",
+      "size_mb": 2.74,
+      "recorded_at": "2026-12-15T02:19:02.889640+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/spin-the-wheel.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/spin-the-wheel/spin-the-wheel_take2.mp4",
+      "size_mb": 3.1,
+      "recorded_at": "2026-12-15T02:20:50.680308+00:00"
+    }
+  ]
+}

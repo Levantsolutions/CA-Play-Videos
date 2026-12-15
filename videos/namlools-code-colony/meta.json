@@ -1,0 +1,23 @@
+{
+  "slug": "namlools-code-colony",
+  "title": "Namlools Code Colony",
+  "url": "https://cleanarcade.com/games/namlools-code-colony.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/namlools-code-colony.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/namlools-code-colony/namlools-code-colony_take1.mp4",
+      "size_mb": 0.39,
+      "recorded_at": "2026-12-15T02:07:22.520849+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/namlools-code-colony.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/namlools-code-colony/namlools-code-colony_take2.mp4",
+      "size_mb": 0.4,
+      "recorded_at": "2026-12-15T02:07:56.911476+00:00"
+    }
+  ]
+}

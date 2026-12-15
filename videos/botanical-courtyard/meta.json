@@ -1,0 +1,23 @@
+{
+  "slug": "botanical-courtyard",
+  "title": "Botanical Courtyard",
+  "url": "https://cleanarcade.com/games/botanical-courtyard.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/botanical-courtyard.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/botanical-courtyard/botanical-courtyard_take1.mp4",
+      "size_mb": 0.13,
+      "recorded_at": "2026-12-15T01:56:06.052771+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/botanical-courtyard.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/botanical-courtyard/botanical-courtyard_take2.mp4",
+      "size_mb": 0.12,
+      "recorded_at": "2026-12-15T01:57:10.135104+00:00"
+    }
+  ]
+}

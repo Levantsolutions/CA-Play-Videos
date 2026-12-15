@@ -1,0 +1,23 @@
+{
+  "slug": "sadaqah-scramble",
+  "title": "Sadaqah Scramble",
+  "url": "https://cleanarcade.com/games/sadaqah-scramble.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/sadaqah-scramble.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/sadaqah-scramble/sadaqah-scramble_take1.mp4",
+      "size_mb": 0.16,
+      "recorded_at": "2026-12-15T02:08:41.728814+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/sadaqah-scramble.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/sadaqah-scramble/sadaqah-scramble_take2.mp4",
+      "size_mb": 0.19,
+      "recorded_at": "2026-12-15T02:09:15.750825+00:00"
+    }
+  ]
+}

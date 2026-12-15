@@ -1,0 +1,23 @@
+{
+  "slug": "silly-faces",
+  "title": "Silly Faces",
+  "url": "https://cleanarcade.com/games/silly-faces.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/silly-faces.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/silly-faces/silly-faces_take1.mp4",
+      "size_mb": 0.21,
+      "recorded_at": "2026-12-15T02:09:18.274965+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/silly-faces.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/silly-faces/silly-faces_take2.mp4",
+      "size_mb": 0.19,
+      "recorded_at": "2026-12-15T02:09:57.979048+00:00"
+    }
+  ]
+}

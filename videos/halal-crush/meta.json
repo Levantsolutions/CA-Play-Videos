@@ -1,0 +1,23 @@
+{
+  "slug": "halal-crush",
+  "title": "Halal Crush",
+  "url": "https://cleanarcade.com/games/halal-crush.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/halal-crush.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/halal-crush/halal-crush_take1.mp4",
+      "size_mb": 0.52,
+      "recorded_at": "2026-12-15T02:02:51.962509+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/halal-crush.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/halal-crush/halal-crush_take2.mp4",
+      "size_mb": 0.52,
+      "recorded_at": "2026-12-15T02:03:47.142234+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "wudu-waterfall",
+  "title": "Wudu Waterfall",
+  "url": "https://cleanarcade.com/games/wudu-waterfall.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/wudu-waterfall.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/wudu-waterfall/wudu-waterfall_take1.mp4",
+      "size_mb": 0.46,
+      "recorded_at": "2026-12-15T02:40:34.656554+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/wudu-waterfall.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/wudu-waterfall/wudu-waterfall_take2.mp4",
+      "size_mb": 0.52,
+      "recorded_at": "2026-12-15T02:41:19.754861+00:00"
+    }
+  ]
+}

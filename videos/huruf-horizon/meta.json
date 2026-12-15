@@ -1,0 +1,23 @@
+{
+  "slug": "huruf-horizon",
+  "title": "Huruf Horizon",
+  "url": "https://cleanarcade.com/games/huruf-horizon.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/huruf-horizon.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/huruf-horizon/huruf-horizon_take1.mp4",
+      "size_mb": 0.34,
+      "recorded_at": "2026-12-15T02:04:01.266878+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/huruf-horizon.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/huruf-horizon/huruf-horizon_take2.mp4",
+      "size_mb": 0.37,
+      "recorded_at": "2026-12-15T02:04:32.741440+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "hadools-mystery-post",
+  "title": "Hadools Mystery Post",
+  "url": "https://cleanarcade.com/games/hadools-mystery-post.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/hadools-mystery-post.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/hadools-mystery-post/hadools-mystery-post_take1.mp4",
+      "size_mb": 0.19,
+      "recorded_at": "2026-12-15T02:02:54.562453+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/hadools-mystery-post.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/hadools-mystery-post/hadools-mystery-post_take2.mp4",
+      "size_mb": 0.35,
+      "recorded_at": "2026-12-15T02:03:29.188500+00:00"
+    }
+  ]
+}

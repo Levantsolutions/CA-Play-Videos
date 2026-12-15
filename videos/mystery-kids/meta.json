@@ -1,0 +1,23 @@
+{
+  "slug": "mystery-kids",
+  "title": "Mystery Kids",
+  "url": "https://cleanarcade.com/games/mystery-kids.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/mystery-kids.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/mystery-kids/mystery-kids_take1.mp4",
+      "size_mb": 0.15,
+      "recorded_at": "2026-12-15T02:10:08.643981+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/mystery-kids.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/mystery-kids/mystery-kids_take2.mp4",
+      "size_mb": 0.07,
+      "recorded_at": "2026-12-15T02:11:44.244214+00:00"
+    }
+  ]
+}

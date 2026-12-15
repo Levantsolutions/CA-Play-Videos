@@ -1,0 +1,23 @@
+{
+  "slug": "henna-nail-spa",
+  "title": "Henna Nail Spa",
+  "url": "https://cleanarcade.com/games/henna-nail-spa.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/henna-nail-spa.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/henna-nail-spa/henna-nail-spa_take1.mp4",
+      "size_mb": 0.42,
+      "recorded_at": "2026-12-15T02:04:43.657920+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/henna-nail-spa.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/henna-nail-spa/henna-nail-spa_take2.mp4",
+      "size_mb": 0.61,
+      "recorded_at": "2026-12-15T02:05:38.856935+00:00"
+    }
+  ]
+}

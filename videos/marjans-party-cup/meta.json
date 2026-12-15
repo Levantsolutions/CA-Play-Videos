@@ -1,0 +1,23 @@
+{
+  "slug": "marjans-party-cup",
+  "title": "Marjans Party Cup",
+  "url": "https://cleanarcade.com/games/marjans-party-cup.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/marjans-party-cup.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/marjans-party-cup/marjans-party-cup_take1.mp4",
+      "size_mb": 0.56,
+      "recorded_at": "2026-12-15T02:07:20.255223+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/marjans-party-cup.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/marjans-party-cup/marjans-party-cup_take2.mp4",
+      "size_mb": 0.7,
+      "recorded_at": "2026-12-15T02:07:57.814768+00:00"
+    }
+  ]
+}

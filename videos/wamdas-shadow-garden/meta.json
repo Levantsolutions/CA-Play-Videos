@@ -1,0 +1,23 @@
+{
+  "slug": "wamdas-shadow-garden",
+  "title": "Wamdas Shadow Garden",
+  "url": "https://cleanarcade.com/games/wamdas-shadow-garden.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/wamdas-shadow-garden.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/wamdas-shadow-garden/wamdas-shadow-garden_take1.mp4",
+      "size_mb": 0.17,
+      "recorded_at": "2026-12-15T02:16:48.950920+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/wamdas-shadow-garden.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/wamdas-shadow-garden/wamdas-shadow-garden_take2.mp4",
+      "size_mb": 0.16,
+      "recorded_at": "2026-12-15T02:17:56.915796+00:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "ihtikar",
+  "title": "Ihtikar",
+  "url": "https://cleanarcade.com/games/ihtikar.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/ihtikar.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/ihtikar/ihtikar_take1.mp4",
+      "size_mb": 0.35,
+      "recorded_at": "2026-12-15T02:05:24.755880+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/ihtikar.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/ihtikar/ihtikar_take2.mp4",
+      "size_mb": 0.24,
+      "recorded_at": "2026-12-15T02:06:26.562971+00:00"
+    }
+  ]
+}

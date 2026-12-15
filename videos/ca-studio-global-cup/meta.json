@@ -1,0 +1,23 @@
+{
+  "slug": "ca-studio-global-cup",
+  "title": "Ca Studio Global Cup",
+  "url": "https://cleanarcade.com/games/ca-studio-global-cup.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/ca-studio-global-cup.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/ca-studio-global-cup/ca-studio-global-cup_take1.mp4",
+      "size_mb": 0.76,
+      "recorded_at": "2026-12-15T01:57:13.388256+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/ca-studio-global-cup.html?ca-embed=1&lang=en&demo=penalty",
+      "file": "videos/ca-studio-global-cup/ca-studio-global-cup_take2.mp4",
+      "size_mb": 0.96,
+      "recorded_at": "2026-12-15T01:58:01.527575+00:00"
+    }
+  ]
+}

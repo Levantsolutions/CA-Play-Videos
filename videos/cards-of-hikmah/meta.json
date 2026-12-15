@@ -1,0 +1,23 @@
+{
+  "slug": "cards-of-hikmah",
+  "title": "Cards Of Hikmah",
+  "url": "https://cleanarcade.com/games/cards-of-hikmah.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/cards-of-hikmah.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/cards-of-hikmah/cards-of-hikmah_take1.mp4",
+      "size_mb": 0.74,
+      "recorded_at": "2026-12-15T01:57:18.283236+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/cards-of-hikmah.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/cards-of-hikmah/cards-of-hikmah_take2.mp4",
+      "size_mb": 0.68,
+      "recorded_at": "2026-12-15T01:58:18.604138+00:00"
+    }
+  ]
+}

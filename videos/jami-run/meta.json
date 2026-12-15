@@ -1,0 +1,23 @@
+{
+  "slug": "jami-run",
+  "title": "Jami Run",
+  "url": "https://cleanarcade.com/games/jami-run.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/jami-run.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/jami-run/jami-run_take1.mp4",
+      "size_mb": 0.17,
+      "recorded_at": "2026-12-15T02:16:59.075075+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/jami-run.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/jami-run/jami-run_take2.mp4",
+      "size_mb": 0.21,
+      "recorded_at": "2026-12-15T02:17:49.366963+00:00"
+    }
+  ]
+}

@@ -1,0 +1,2813 @@
+{
+  "generated_at": "2026-12-15T02:41:30.880975+00:00",
+  "total_games_recorded": 122,
+  "total_videos": 244,
+  "games": [
+    {
+      "slug": "air-hockey",
+      "title": "Air Hockey",
+      "url": "https://cleanarcade.com/games/air-hockey.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/air-hockey.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/air-hockey/air-hockey_take1.mp4",
+          "size_mb": 0.35,
+          "recorded_at": "2026-12-15T01:54:55.988648+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/air-hockey.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/air-hockey/air-hockey_take2.mp4",
+          "size_mb": 0.47,
+          "recorded_at": "2026-12-15T01:55:30.518490+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "aquarium",
+      "title": "Aquarium",
+      "url": "https://cleanarcade.com/games/aquarium.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/aquarium.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/aquarium/aquarium_take1.mp4",
+          "size_mb": 0.32,
+          "recorded_at": "2026-12-15T01:55:21.284147+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/aquarium.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/aquarium/aquarium_take2.mp4",
+          "size_mb": 0.23,
+          "recorded_at": "2026-12-15T01:55:59.711518+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "atoums-reef-restorers",
+      "title": "Atoums Reef Restorers",
+      "url": "https://cleanarcade.com/games/atoums-reef-restorers.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/atoums-reef-restorers.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/atoums-reef-restorers/atoums-reef-restorers_take1.mp4",
+          "size_mb": 1.23,
+          "recorded_at": "2026-12-15T01:55:17.495419+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/atoums-reef-restorers.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/atoums-reef-restorers/atoums-reef-restorers_take2.mp4",
+          "size_mb": 1.19,
+          "recorded_at": "2026-12-15T01:56:13.347886+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "balloon-pop-party",
+      "title": "Balloon Pop Party",
+      "url": "https://cleanarcade.com/games/balloon-pop-party.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/balloon-pop-party.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/balloon-pop-party/balloon-pop-party_take1.mp4",
+          "size_mb": 0.16,
+          "recorded_at": "2026-12-15T01:55:16.238654+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/balloon-pop-party.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/balloon-pop-party/balloon-pop-party_take2.mp4",
+          "size_mb": 0.07,
+          "recorded_at": "2026-12-15T01:57:38.210964+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "balloonas-puzzle-party",
+      "title": "Balloonas Puzzle Party",
+      "url": "https://cleanarcade.com/games/balloonas-puzzle-party.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/balloonas-puzzle-party.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/balloonas-puzzle-party/balloonas-puzzle-party_take1.mp4",
+          "size_mb": 0.34,
+          "recorded_at": "2026-12-15T01:54:51.509465+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/balloonas-puzzle-party.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/balloonas-puzzle-party/balloonas-puzzle-party_take2.mp4",
+          "size_mb": 0.32,
+          "recorded_at": "2026-12-15T01:55:57.857243+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "barakah-souq-rush",
+      "title": "Barakah Souq Rush",
+      "url": "https://cleanarcade.com/games/barakah-souq-rush.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/barakah-souq-rush.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/barakah-souq-rush/barakah-souq-rush_take1.mp4",
+          "size_mb": 0.19,
+          "recorded_at": "2026-12-15T01:55:02.700361+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/barakah-souq-rush.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/barakah-souq-rush/barakah-souq-rush_take2.mp4",
+          "size_mb": 0.2,
+          "recorded_at": "2026-12-15T01:55:59.755587+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "basketball",
+      "title": "Basketball",
+      "url": "https://cleanarcade.com/games/basketball.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/basketball.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/basketball/basketball_take1.mp4",
+          "size_mb": 2.29,
+          "recorded_at": "2026-12-15T01:56:22.348258+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/basketball.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/basketball/basketball_take2.mp4",
+          "size_mb": 1.1,
+          "recorded_at": "2026-12-15T01:58:33.122716+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "bead-bracelet-studio",
+      "title": "Bead Bracelet Studio",
+      "url": "https://cleanarcade.com/games/bead-bracelet-studio.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/bead-bracelet-studio.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/bead-bracelet-studio/bead-bracelet-studio_take1.mp4",
+          "size_mb": 0.19,
+          "recorded_at": "2026-12-15T01:54:57.285600+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/bead-bracelet-studio.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/bead-bracelet-studio/bead-bracelet-studio_take2.mp4",
+          "size_mb": 0.27,
+          "recorded_at": "2026-12-15T01:55:31.263753+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "beat-bounce",
+      "title": "Beat Bounce",
+      "url": "https://cleanarcade.com/games/beat-bounce.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/beat-bounce.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/beat-bounce/beat-bounce_take1.mp4",
+          "size_mb": 0.08,
+          "recorded_at": "2026-12-15T01:55:03.000882+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/beat-bounce.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/beat-bounce/beat-bounce_take2.mp4",
+          "size_mb": 0.07,
+          "recorded_at": "2026-12-15T01:56:27.483562+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "binaa-builder",
+      "title": "Binaa Builder",
+      "url": "https://cleanarcade.com/games/binaa-builder.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/binaa-builder.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/binaa-builder/binaa-builder_take1.mp4",
+          "size_mb": 0.98,
+          "recorded_at": "2026-12-15T01:55:02.412724+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/binaa-builder.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/binaa-builder/binaa-builder_take2.mp4",
+          "size_mb": 0.93,
+          "recorded_at": "2026-12-15T01:55:41.899061+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "botanical-courtyard",
+      "title": "Botanical Courtyard",
+      "url": "https://cleanarcade.com/games/botanical-courtyard.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/botanical-courtyard.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/botanical-courtyard/botanical-courtyard_take1.mp4",
+          "size_mb": 0.13,
+          "recorded_at": "2026-12-15T01:56:06.052771+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/botanical-courtyard.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/botanical-courtyard/botanical-courtyard_take2.mp4",
+          "size_mb": 0.12,
+          "recorded_at": "2026-12-15T01:57:10.135104+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "bouquet-boutique",
+      "title": "Bouquet Boutique",
+      "url": "https://cleanarcade.com/games/bouquet-boutique.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/bouquet-boutique.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/bouquet-boutique/bouquet-boutique_take1.mp4",
+          "size_mb": 0.35,
+          "recorded_at": "2026-12-15T01:56:54.108545+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/bouquet-boutique.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/bouquet-boutique/bouquet-boutique_take2.mp4",
+          "size_mb": 0.33,
+          "recorded_at": "2026-12-15T01:57:29.046116+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "builders-of-the-ummah",
+      "title": "Builders Of The Ummah",
+      "url": "https://cleanarcade.com/games/builders-of-the-ummah.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/builders-of-the-ummah.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/builders-of-the-ummah/builders-of-the-ummah_take1.mp4",
+          "size_mb": 0.27,
+          "recorded_at": "2026-12-15T01:56:47.096018+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/builders-of-the-ummah.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/builders-of-the-ummah/builders-of-the-ummah_take2.mp4",
+          "size_mb": 0.32,
+          "recorded_at": "2026-12-15T01:57:20.361245+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "buraq-glide",
+      "title": "Buraq Glide",
+      "url": "https://cleanarcade.com/games/buraq-glide.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/buraq-glide.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/buraq-glide/buraq-glide_take1.mp4",
+          "size_mb": 4.12,
+          "recorded_at": "2026-12-15T02:00:02.533087+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/buraq-glide.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/buraq-glide/buraq-glide_take2.mp4",
+          "size_mb": 1.73,
+          "recorded_at": "2026-12-15T02:00:36.284810+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "ca-studio-global-cup",
+      "title": "Ca Studio Global Cup",
+      "url": "https://cleanarcade.com/games/ca-studio-global-cup.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/ca-studio-global-cup.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/ca-studio-global-cup/ca-studio-global-cup_take1.mp4",
+          "size_mb": 0.76,
+          "recorded_at": "2026-12-15T01:57:13.388256+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/ca-studio-global-cup.html?ca-embed=1&lang=en&demo=penalty",
+          "file": "videos/ca-studio-global-cup/ca-studio-global-cup_take2.mp4",
+          "size_mb": 0.96,
+          "recorded_at": "2026-12-15T01:58:01.527575+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "cards-of-hikmah",
+      "title": "Cards Of Hikmah",
+      "url": "https://cleanarcade.com/games/cards-of-hikmah.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/cards-of-hikmah.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/cards-of-hikmah/cards-of-hikmah_take1.mp4",
+          "size_mb": 0.74,
+          "recorded_at": "2026-12-15T01:57:18.283236+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/cards-of-hikmah.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/cards-of-hikmah/cards-of-hikmah_take2.mp4",
+          "size_mb": 0.68,
+          "recorded_at": "2026-12-15T01:58:18.604138+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "carrom-strike",
+      "title": "Carrom Strike",
+      "url": "https://cleanarcade.com/games/carrom-strike.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/carrom-strike.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/carrom-strike/carrom-strike_take1.mp4",
+          "size_mb": 0.32,
+          "recorded_at": "2026-12-15T01:59:06.157477+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/carrom-strike.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/carrom-strike/carrom-strike_take2.mp4",
+          "size_mb": 0.47,
+          "recorded_at": "2026-12-15T01:59:39.271679+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "city-kart",
+      "title": "City Kart",
+      "url": "https://cleanarcade.com/games/city-kart.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/city-kart.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/city-kart/city-kart_take1.mp4",
+          "size_mb": 0.76,
+          "recorded_at": "2026-12-15T01:56:10.130863+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/city-kart.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/city-kart/city-kart_take2.mp4",
+          "size_mb": 0.81,
+          "recorded_at": "2026-12-15T01:56:49.189650+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "city-parkour",
+      "title": "City Parkour",
+      "url": "https://cleanarcade.com/games/city-parkour.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/city-parkour.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/city-parkour/city-parkour_take1.mp4",
+          "size_mb": 2.15,
+          "recorded_at": "2026-12-15T02:00:43.251396+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/city-parkour.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/city-parkour/city-parkour_take2.mp4",
+          "size_mb": 2.15,
+          "recorded_at": "2026-12-15T02:04:04.567186+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "clean-arcade-world",
+      "title": "Clean Arcade World",
+      "url": "https://cleanarcade.com/games/clean-arcade-world.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/clean-arcade-world.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/clean-arcade-world/clean-arcade-world_take1.mp4",
+          "size_mb": 0.2,
+          "recorded_at": "2026-12-15T01:56:37.902582+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/clean-arcade-world.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/clean-arcade-world/clean-arcade-world_take2.mp4",
+          "size_mb": 0.22,
+          "recorded_at": "2026-12-15T01:58:04.547806+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "cloud-hopper",
+      "title": "Cloud Hopper",
+      "url": "https://cleanarcade.com/games/cloud-hopper.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/cloud-hopper.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/cloud-hopper/cloud-hopper_take1.mp4",
+          "size_mb": 0.15,
+          "recorded_at": "2026-12-15T01:58:15.088174+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/cloud-hopper.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/cloud-hopper/cloud-hopper_take2.mp4",
+          "size_mb": 0.1,
+          "recorded_at": "2026-12-15T01:59:05.807127+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "color-flask",
+      "title": "Color Flask",
+      "url": "https://cleanarcade.com/games/color-flask.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/color-flask.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/color-flask/color-flask_take1.mp4",
+          "size_mb": 0.12,
+          "recorded_at": "2026-12-15T01:58:06.039636+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/color-flask.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/color-flask/color-flask_take2.mp4",
+          "size_mb": 0.11,
+          "recorded_at": "2026-12-15T01:59:33.804509+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "color-splash",
+      "title": "Color Splash",
+      "url": "https://cleanarcade.com/games/color-splash.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/color-splash.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/color-splash/color-splash_take1.mp4",
+          "size_mb": 0.12,
+          "recorded_at": "2026-12-15T01:58:12.245667+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/color-splash.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/color-splash/color-splash_take2.mp4",
+          "size_mb": 0.17,
+          "recorded_at": "2026-12-15T02:00:05.807275+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "companions-of-the-oasis",
+      "title": "Companions Of The Oasis",
+      "url": "https://cleanarcade.com/games/companions-of-the-oasis.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/companions-of-the-oasis.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/companions-of-the-oasis/companions-of-the-oasis_take1.mp4",
+          "size_mb": 1.96,
+          "recorded_at": "2026-12-15T02:01:14.440604+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/companions-of-the-oasis.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/companions-of-the-oasis/companions-of-the-oasis_take2.mp4",
+          "size_mb": 1.34,
+          "recorded_at": "2026-12-15T02:01:48.726634+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "connect-four",
+      "title": "Connect Four",
+      "url": "https://cleanarcade.com/games/connect-four.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/connect-four.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/connect-four/connect-four_take1.mp4",
+          "size_mb": 0.44,
+          "recorded_at": "2026-12-15T01:58:36.211783+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/connect-four.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/connect-four/connect-four_take2.mp4",
+          "size_mb": 0.32,
+          "recorded_at": "2026-12-15T01:59:09.010344+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "couture-atelier",
+      "title": "Couture Atelier",
+      "url": "https://cleanarcade.com/games/couture-atelier.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/couture-atelier.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/couture-atelier/couture-atelier_take1.mp4",
+          "size_mb": 0.1,
+          "recorded_at": "2026-12-15T01:58:52.965584+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/couture-atelier.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/couture-atelier/couture-atelier_take2.mp4",
+          "size_mb": 0.08,
+          "recorded_at": "2026-12-15T02:00:12.174573+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "crescent-relay",
+      "title": "Crescent Relay",
+      "url": "https://cleanarcade.com/games/crescent-relay.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/crescent-relay.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/crescent-relay/crescent-relay_take1.mp4",
+          "size_mb": 0.33,
+          "recorded_at": "2026-12-15T02:00:15.277301+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/crescent-relay.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/crescent-relay/crescent-relay_take2.mp4",
+          "size_mb": 0.36,
+          "recorded_at": "2026-12-15T02:00:54.775061+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "crescent-slicer",
+      "title": "Crescent Slicer",
+      "url": "https://cleanarcade.com/games/crescent-slicer.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/crescent-slicer.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/crescent-slicer/crescent-slicer_take1.mp4",
+          "size_mb": 0.06,
+          "recorded_at": "2026-12-15T01:57:25.325723+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/crescent-slicer.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/crescent-slicer/crescent-slicer_take2.mp4",
+          "size_mb": 0.06,
+          "recorded_at": "2026-12-15T01:59:11.635526+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "critter-band",
+      "title": "Critter Band",
+      "url": "https://cleanarcade.com/games/critter-band.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/critter-band.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/critter-band/critter-band_take1.mp4",
+          "size_mb": 0.11,
+          "recorded_at": "2026-12-15T02:04:40.055121+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/critter-band.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/critter-band/critter-band_take2.mp4",
+          "size_mb": 0.08,
+          "recorded_at": "2026-12-15T02:05:58.480144+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "dajaj-dash",
+      "title": "Dajaj Dash",
+      "url": "https://cleanarcade.com/games/dajaj-dash.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/dajaj-dash.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/dajaj-dash/dajaj-dash_take1.mp4",
+          "size_mb": 0.11,
+          "recorded_at": "2026-12-15T01:59:07.399906+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/dajaj-dash.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/dajaj-dash/dajaj-dash_take2.mp4",
+          "size_mb": 0.12,
+          "recorded_at": "2026-12-15T02:00:08.121692+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "dama-checkers",
+      "title": "Dama Checkers",
+      "url": "https://cleanarcade.com/games/dama-checkers.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/dama-checkers.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/dama-checkers/dama-checkers_take1.mp4",
+          "size_mb": 0.55,
+          "recorded_at": "2026-12-15T02:00:13.360959+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/dama-checkers.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/dama-checkers/dama-checkers_take2.mp4",
+          "size_mb": 0.54,
+          "recorded_at": "2026-12-15T02:00:46.991909+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "dominoes",
+      "title": "Dominoes",
+      "url": "https://cleanarcade.com/games/dominoes.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/dominoes.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/dominoes/dominoes_take1.mp4",
+          "size_mb": 0.33,
+          "recorded_at": "2026-12-15T02:00:56.829468+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/dominoes.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/dominoes/dominoes_take2.mp4",
+          "size_mb": 0.3,
+          "recorded_at": "2026-12-15T02:01:29.831546+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "dots-and-boxes",
+      "title": "Dots And Boxes",
+      "url": "https://cleanarcade.com/games/dots-and-boxes.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/dots-and-boxes.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/dots-and-boxes/dots-and-boxes_take1.mp4",
+          "size_mb": 0.49,
+          "recorded_at": "2026-12-15T02:02:23.529067+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/dots-and-boxes.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/dots-and-boxes/dots-and-boxes_take2.mp4",
+          "size_mb": 0.3,
+          "recorded_at": "2026-12-15T02:02:57.757186+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "dream-room-makeover",
+      "title": "Dream Room Makeover",
+      "url": "https://cleanarcade.com/games/dream-room-makeover.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/dream-room-makeover.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/dream-room-makeover/dream-room-makeover_take1.mp4",
+          "size_mb": 0.49,
+          "recorded_at": "2026-12-15T02:02:20.389538+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/dream-room-makeover.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/dream-room-makeover/dream-room-makeover_take2.mp4",
+          "size_mb": 0.18,
+          "recorded_at": "2026-12-15T02:02:52.673365+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "earth-guardian",
+      "title": "Earth Guardian",
+      "url": "https://cleanarcade.com/games/earth-guardian.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/earth-guardian.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/earth-guardian/earth-guardian_take1.mp4",
+          "size_mb": 0.27,
+          "recorded_at": "2026-12-15T01:59:42.151476+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/earth-guardian.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/earth-guardian/earth-guardian_take2.mp4",
+          "size_mb": 0.31,
+          "recorded_at": "2026-12-15T02:00:14.306848+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "eid-express",
+      "title": "Eid Express",
+      "url": "https://cleanarcade.com/games/eid-express.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/eid-express.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/eid-express/eid-express_take1.mp4",
+          "size_mb": 1.9,
+          "recorded_at": "2026-12-15T02:01:28.227297+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/eid-express.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/eid-express/eid-express_take2.mp4",
+          "size_mb": 2.12,
+          "recorded_at": "2026-12-15T02:02:17.735770+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "eid-train",
+      "title": "Eid Train",
+      "url": "https://cleanarcade.com/games/eid-train.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/eid-train.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/eid-train/eid-train_take1.mp4",
+          "size_mb": 0.24,
+          "recorded_at": "2026-12-15T02:01:31.178827+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/eid-train.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/eid-train/eid-train_take2.mp4",
+          "size_mb": 0.2,
+          "recorded_at": "2026-12-15T02:02:04.024966+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "fluffy-shepherd",
+      "title": "Fluffy Shepherd",
+      "url": "https://cleanarcade.com/games/fluffy-shepherd.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/fluffy-shepherd.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/fluffy-shepherd/fluffy-shepherd_take1.mp4",
+          "size_mb": 0.14,
+          "recorded_at": "2026-12-15T02:01:09.191878+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/fluffy-shepherd.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/fluffy-shepherd/fluffy-shepherd_take2.mp4",
+          "size_mb": 0.17,
+          "recorded_at": "2026-12-15T02:02:31.798836+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "fruit-slice-fun",
+      "title": "Fruit Slice Fun",
+      "url": "https://cleanarcade.com/games/fruit-slice-fun.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/fruit-slice-fun.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/fruit-slice-fun/fruit-slice-fun_take1.mp4",
+          "size_mb": 0.12,
+          "recorded_at": "2026-12-15T02:08:13.204164+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/fruit-slice-fun.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/fruit-slice-fun/fruit-slice-fun_take2.mp4",
+          "size_mb": 0.15,
+          "recorded_at": "2026-12-15T02:11:14.528058+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "garden-of-words",
+      "title": "Garden Of Words",
+      "url": "https://cleanarcade.com/games/garden-of-words.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/garden-of-words.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/garden-of-words/garden-of-words_take1.mp4",
+          "size_mb": 0.25,
+          "recorded_at": "2026-12-15T02:01:09.463119+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/garden-of-words.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/garden-of-words/garden-of-words_take2.mp4",
+          "size_mb": 0.29,
+          "recorded_at": "2026-12-15T02:01:42.122211+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "giggle-canvas",
+      "title": "Giggle Canvas",
+      "url": "https://cleanarcade.com/games/giggle-canvas.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/giggle-canvas.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/giggle-canvas/giggle-canvas_take1.mp4",
+          "size_mb": 0.19,
+          "recorded_at": "2026-12-15T02:01:23.829931+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/giggle-canvas.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/giggle-canvas/giggle-canvas_take2.mp4",
+          "size_mb": 0.19,
+          "recorded_at": "2026-12-15T02:02:03.992490+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "glow-zone-arena",
+      "title": "Glow Zone Arena",
+      "url": "https://cleanarcade.com/games/glow-zone-arena.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/glow-zone-arena.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/glow-zone-arena/glow-zone-arena_take1.mp4",
+          "size_mb": 0.44,
+          "recorded_at": "2026-12-15T02:02:03.300729+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/glow-zone-arena.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/glow-zone-arena/glow-zone-arena_take2.mp4",
+          "size_mb": 0.43,
+          "recorded_at": "2026-12-15T02:02:35.847650+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "good-path",
+      "title": "Good Path",
+      "url": "https://cleanarcade.com/games/good-path.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/good-path.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/good-path/good-path_take1.mp4",
+          "size_mb": 0.3,
+          "recorded_at": "2026-12-15T02:03:32.101290+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/good-path.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/good-path/good-path_take2.mp4",
+          "size_mb": 0.29,
+          "recorded_at": "2026-12-15T02:04:05.975690+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "guess-the-country",
+      "title": "Guess The Country",
+      "url": "https://cleanarcade.com/games/guess-the-country.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/guess-the-country.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/guess-the-country/guess-the-country_take1.mp4",
+          "size_mb": 0.27,
+          "recorded_at": "2026-12-15T02:03:23.873219+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/guess-the-country.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/guess-the-country/guess-the-country_take2.mp4",
+          "size_mb": 0.38,
+          "recorded_at": "2026-12-15T02:03:54.913693+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "guess-with-naqooz",
+      "title": "Guess With Naqooz",
+      "url": "https://cleanarcade.com/games/guess-with-naqooz.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/guess-with-naqooz.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/guess-with-naqooz/guess-with-naqooz_take1.mp4",
+          "size_mb": 0.93,
+          "recorded_at": "2026-12-15T02:00:51.188777+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/guess-with-naqooz.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/guess-with-naqooz/guess-with-naqooz_take2.mp4",
+          "size_mb": 0.41,
+          "recorded_at": "2026-12-15T02:01:26.296633+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "hadaf-shootout",
+      "title": "Hadaf Shootout",
+      "url": "https://cleanarcade.com/games/hadaf-shootout.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/hadaf-shootout.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/hadaf-shootout/hadaf-shootout_take1.mp4",
+          "size_mb": 1.97,
+          "recorded_at": "2026-12-15T02:03:21.019915+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/hadaf-shootout.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/hadaf-shootout/hadaf-shootout_take2.mp4",
+          "size_mb": 1.93,
+          "recorded_at": "2026-12-15T02:04:23.080124+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "hadools-mystery-post",
+      "title": "Hadools Mystery Post",
+      "url": "https://cleanarcade.com/games/hadools-mystery-post.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/hadools-mystery-post.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/hadools-mystery-post/hadools-mystery-post_take1.mp4",
+          "size_mb": 0.19,
+          "recorded_at": "2026-12-15T02:02:54.562453+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/hadools-mystery-post.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/hadools-mystery-post/hadools-mystery-post_take2.mp4",
+          "size_mb": 0.35,
+          "recorded_at": "2026-12-15T02:03:29.188500+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "hakawis-story-studio",
+      "title": "Hakawis Story Studio",
+      "url": "https://cleanarcade.com/games/hakawis-story-studio.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/hakawis-story-studio.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/hakawis-story-studio/hakawis-story-studio_take1.mp4",
+          "size_mb": 0.76,
+          "recorded_at": "2026-12-15T02:04:11.427280+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/hakawis-story-studio.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/hakawis-story-studio/hakawis-story-studio_take2.mp4",
+          "size_mb": 0.32,
+          "recorded_at": "2026-12-15T02:04:45.864496+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "halal-baking-academy",
+      "title": "Halal Baking Academy",
+      "url": "https://cleanarcade.com/games/halal-baking-academy.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/halal-baking-academy.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/halal-baking-academy/halal-baking-academy_take1.mp4",
+          "size_mb": 0.12,
+          "recorded_at": "2026-12-15T02:13:31.616675+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/halal-baking-academy.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/halal-baking-academy/halal-baking-academy_take2.mp4",
+          "size_mb": 0.14,
+          "recorded_at": "2026-12-15T02:15:11.299895+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "halal-candy-crane",
+      "title": "Halal Candy Crane",
+      "url": "https://cleanarcade.com/games/halal-candy-crane.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/halal-candy-crane.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/halal-candy-crane/halal-candy-crane_take1.mp4",
+          "size_mb": 0.17,
+          "recorded_at": "2026-12-15T02:02:35.774226+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/halal-candy-crane.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/halal-candy-crane/halal-candy-crane_take2.mp4",
+          "size_mb": 0.23,
+          "recorded_at": "2026-12-15T02:04:55.646517+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "halal-crush",
+      "title": "Halal Crush",
+      "url": "https://cleanarcade.com/games/halal-crush.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/halal-crush.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/halal-crush/halal-crush_take1.mp4",
+          "size_mb": 0.52,
+          "recorded_at": "2026-12-15T02:02:51.962509+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/halal-crush.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/halal-crush/halal-crush_take2.mp4",
+          "size_mb": 0.52,
+          "recorded_at": "2026-12-15T02:03:47.142234+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "halal-harvest",
+      "title": "Halal Harvest",
+      "url": "https://cleanarcade.com/games/halal-harvest.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/halal-harvest.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/halal-harvest/halal-harvest_take1.mp4",
+          "size_mb": 0.21,
+          "recorded_at": "2026-12-15T02:03:23.253075+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/halal-harvest.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/halal-harvest/halal-harvest_take2.mp4",
+          "size_mb": 0.36,
+          "recorded_at": "2026-12-15T02:04:53.674273+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "halal-pizza-chef",
+      "title": "Halal Pizza Chef",
+      "url": "https://cleanarcade.com/games/halal-pizza-chef.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/halal-pizza-chef.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/halal-pizza-chef/halal-pizza-chef_take1.mp4",
+          "size_mb": 0.46,
+          "recorded_at": "2026-12-15T02:05:04.453609+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/halal-pizza-chef.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/halal-pizza-chef/halal-pizza-chef_take2.mp4",
+          "size_mb": 0.49,
+          "recorded_at": "2026-12-15T02:06:02.195378+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "henna-nail-spa",
+      "title": "Henna Nail Spa",
+      "url": "https://cleanarcade.com/games/henna-nail-spa.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/henna-nail-spa.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/henna-nail-spa/henna-nail-spa_take1.mp4",
+          "size_mb": 0.42,
+          "recorded_at": "2026-12-15T02:04:43.657920+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/henna-nail-spa.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/henna-nail-spa/henna-nail-spa_take2.mp4",
+          "size_mb": 0.61,
+          "recorded_at": "2026-12-15T02:05:38.856935+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "hidden-giggles",
+      "title": "Hidden Giggles",
+      "url": "https://cleanarcade.com/games/hidden-giggles.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/hidden-giggles.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/hidden-giggles/hidden-giggles_take1.mp4",
+          "size_mb": 0.11,
+          "recorded_at": "2026-12-15T02:02:03.290921+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/hidden-giggles.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/hidden-giggles/hidden-giggles_take2.mp4",
+          "size_mb": 0.13,
+          "recorded_at": "2026-12-15T02:02:59.963963+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "hide-and-seek-with-asooly",
+      "title": "Hide And Seek With Asooly",
+      "url": "https://cleanarcade.com/games/hide-and-seek-with-asooly.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/hide-and-seek-with-asooly.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/hide-and-seek-with-asooly/hide-and-seek-with-asooly_take1.mp4",
+          "size_mb": 0.35,
+          "recorded_at": "2026-12-15T02:04:59.939838+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/hide-and-seek-with-asooly.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/hide-and-seek-with-asooly/hide-and-seek-with-asooly_take2.mp4",
+          "size_mb": 0.46,
+          "recorded_at": "2026-12-15T02:05:35.976484+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "huruf-horizon",
+      "title": "Huruf Horizon",
+      "url": "https://cleanarcade.com/games/huruf-horizon.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/huruf-horizon.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/huruf-horizon/huruf-horizon_take1.mp4",
+          "size_mb": 0.34,
+          "recorded_at": "2026-12-15T02:04:01.266878+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/huruf-horizon.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/huruf-horizon/huruf-horizon_take2.mp4",
+          "size_mb": 0.37,
+          "recorded_at": "2026-12-15T02:04:32.741440+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "ihtikar",
+      "title": "Ihtikar",
+      "url": "https://cleanarcade.com/games/ihtikar.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/ihtikar.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/ihtikar/ihtikar_take1.mp4",
+          "size_mb": 0.35,
+          "recorded_at": "2026-12-15T02:05:24.755880+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/ihtikar.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/ihtikar/ihtikar_take2.mp4",
+          "size_mb": 0.24,
+          "recorded_at": "2026-12-15T02:06:26.562971+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "jami-run",
+      "title": "Jami Run",
+      "url": "https://cleanarcade.com/games/jami-run.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/jami-run.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/jami-run/jami-run_take1.mp4",
+          "size_mb": 0.17,
+          "recorded_at": "2026-12-15T02:16:59.075075+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/jami-run.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/jami-run/jami-run_take2.mp4",
+          "size_mb": 0.21,
+          "recorded_at": "2026-12-15T02:17:49.366963+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "jannah-gardens",
+      "title": "Jannah Gardens",
+      "url": "https://cleanarcade.com/games/jannah-gardens.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/jannah-gardens.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/jannah-gardens/jannah-gardens_take1.mp4",
+          "size_mb": 1.64,
+          "recorded_at": "2026-12-15T02:06:52.153838+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/jannah-gardens.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/jannah-gardens/jannah-gardens_take2.mp4",
+          "size_mb": 1.55,
+          "recorded_at": "2026-12-15T02:07:27.554077+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "juice-rush",
+      "title": "Juice Rush",
+      "url": "https://cleanarcade.com/games/juice-rush.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/juice-rush.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/juice-rush/juice-rush_take1.mp4",
+          "size_mb": 0.04,
+          "recorded_at": "2026-12-15T02:04:28.026894+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/juice-rush.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/juice-rush/juice-rush_take2.mp4",
+          "size_mb": 0.06,
+          "recorded_at": "2026-12-15T02:06:22.039688+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "katkoots-bumper-slide",
+      "title": "Katkoots Bumper Slide",
+      "url": "https://cleanarcade.com/games/katkoots-bumper-slide.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/katkoots-bumper-slide.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/katkoots-bumper-slide/katkoots-bumper-slide_take1.mp4",
+          "size_mb": 0.61,
+          "recorded_at": "2026-12-15T02:05:35.483217+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/katkoots-bumper-slide.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/katkoots-bumper-slide/katkoots-bumper-slide_take2.mp4",
+          "size_mb": 0.68,
+          "recorded_at": "2026-12-15T02:06:16.587969+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "lantern-drop",
+      "title": "Lantern Drop",
+      "url": "https://cleanarcade.com/games/lantern-drop.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/lantern-drop.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/lantern-drop/lantern-drop_take1.mp4",
+          "size_mb": 0.1,
+          "recorded_at": "2026-12-15T02:06:42.468651+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/lantern-drop.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/lantern-drop/lantern-drop_take2.mp4",
+          "size_mb": 0.06,
+          "recorded_at": "2026-12-15T02:08:24.498822+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "lantern-labyrinth",
+      "title": "Lantern Labyrinth",
+      "url": "https://cleanarcade.com/games/lantern-labyrinth.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/lantern-labyrinth.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/lantern-labyrinth/lantern-labyrinth_take1.mp4",
+          "size_mb": 0.69,
+          "recorded_at": "2026-12-15T02:06:19.047540+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/lantern-labyrinth.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/lantern-labyrinth/lantern-labyrinth_take2.mp4",
+          "size_mb": 0.61,
+          "recorded_at": "2026-12-15T02:06:55.517220+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "little-friends-playmat",
+      "title": "Little Friends Playmat",
+      "url": "https://cleanarcade.com/games/little-friends-playmat.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/little-friends-playmat.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/little-friends-playmat/little-friends-playmat_take1.mp4",
+          "size_mb": 0.18,
+          "recorded_at": "2026-12-15T02:03:43.211843+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/little-friends-playmat.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/little-friends-playmat/little-friends-playmat_take2.mp4",
+          "size_mb": 0.21,
+          "recorded_at": "2026-12-15T02:04:52.579513+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "ludo",
+      "title": "Ludo",
+      "url": "https://cleanarcade.com/games/ludo.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/ludo.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/ludo/ludo_take1.mp4",
+          "size_mb": 0.38,
+          "recorded_at": "2026-12-15T02:06:11.592557+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/ludo.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/ludo/ludo_take2.mp4",
+          "size_mb": 0.53,
+          "recorded_at": "2026-12-15T02:06:47.821153+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "mancala-seeds",
+      "title": "Mancala Seeds",
+      "url": "https://cleanarcade.com/games/mancala-seeds.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/mancala-seeds.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/mancala-seeds/mancala-seeds_take1.mp4",
+          "size_mb": 0.46,
+          "recorded_at": "2026-12-15T02:05:05.309579+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/mancala-seeds.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/mancala-seeds/mancala-seeds_take2.mp4",
+          "size_mb": 0.36,
+          "recorded_at": "2026-12-15T02:05:38.644320+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "marjans-party-cup",
+      "title": "Marjans Party Cup",
+      "url": "https://cleanarcade.com/games/marjans-party-cup.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/marjans-party-cup.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/marjans-party-cup/marjans-party-cup_take1.mp4",
+          "size_mb": 0.56,
+          "recorded_at": "2026-12-15T02:07:20.255223+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/marjans-party-cup.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/marjans-party-cup/marjans-party-cup_take2.mp4",
+          "size_mb": 0.7,
+          "recorded_at": "2026-12-15T02:07:57.814768+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "meadow-flock-dash",
+      "title": "Meadow Flock Dash",
+      "url": "https://cleanarcade.com/games/meadow-flock-dash.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/meadow-flock-dash.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/meadow-flock-dash/meadow-flock-dash_take1.mp4",
+          "size_mb": 0.09,
+          "recorded_at": "2026-12-15T02:18:32.984738+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/meadow-flock-dash.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/meadow-flock-dash/meadow-flock-dash_take2.mp4",
+          "size_mb": 0.1,
+          "recorded_at": "2026-12-15T02:19:32.094911+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "memory-match-zoo",
+      "title": "Memory Match Zoo",
+      "url": "https://cleanarcade.com/games/memory-match-zoo.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/memory-match-zoo.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/memory-match-zoo/memory-match-zoo_take1.mp4",
+          "size_mb": 0.27,
+          "recorded_at": "2026-12-15T02:08:03.819975+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/memory-match-zoo.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/memory-match-zoo/memory-match-zoo_take2.mp4",
+          "size_mb": 0.26,
+          "recorded_at": "2026-12-15T02:08:37.699443+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "metro-bus",
+      "title": "Metro Bus",
+      "url": "https://cleanarcade.com/games/metro-bus.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/metro-bus.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/metro-bus/metro-bus_take1.mp4",
+          "size_mb": 1.81,
+          "recorded_at": "2026-12-15T02:11:06.581905+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/metro-bus.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/metro-bus/metro-bus_take2.mp4",
+          "size_mb": 3.46,
+          "recorded_at": "2026-12-15T02:14:20.027279+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "metro-taxi",
+      "title": "Metro Taxi",
+      "url": "https://cleanarcade.com/games/metro-taxi.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/metro-taxi.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/metro-taxi/metro-taxi_take1.mp4",
+          "size_mb": 2.35,
+          "recorded_at": "2026-12-15T02:07:14.139230+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/metro-taxi.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/metro-taxi/metro-taxi_take2.mp4",
+          "size_mb": 1.92,
+          "recorded_at": "2026-12-15T02:08:12.939031+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "mystery-kids",
+      "title": "Mystery Kids",
+      "url": "https://cleanarcade.com/games/mystery-kids.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/mystery-kids.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/mystery-kids/mystery-kids_take1.mp4",
+          "size_mb": 0.15,
+          "recorded_at": "2026-12-15T02:10:08.643981+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/mystery-kids.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/mystery-kids/mystery-kids_take2.mp4",
+          "size_mb": 0.07,
+          "recorded_at": "2026-12-15T02:11:44.244214+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "nafs-protector",
+      "title": "Nafs Protector",
+      "url": "https://cleanarcade.com/games/nafs-protector.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/nafs-protector.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/nafs-protector/nafs-protector_take1.mp4",
+          "size_mb": 0.35,
+          "recorded_at": "2026-12-15T02:07:28.215595+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/nafs-protector.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/nafs-protector/nafs-protector_take2.mp4",
+          "size_mb": 0.42,
+          "recorded_at": "2026-12-15T02:08:00.542465+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "name-and-letter",
+      "title": "Name And Letter",
+      "url": "https://cleanarcade.com/games/name-and-letter.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/name-and-letter.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/name-and-letter/name-and-letter_take1.mp4",
+          "size_mb": 0.23,
+          "recorded_at": "2026-12-15T02:05:59.245291+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/name-and-letter.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/name-and-letter/name-and-letter_take2.mp4",
+          "size_mb": 0.28,
+          "recorded_at": "2026-12-15T02:06:31.008137+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "namlools-code-colony",
+      "title": "Namlools Code Colony",
+      "url": "https://cleanarcade.com/games/namlools-code-colony.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/namlools-code-colony.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/namlools-code-colony/namlools-code-colony_take1.mp4",
+          "size_mb": 0.39,
+          "recorded_at": "2026-12-15T02:07:22.520849+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/namlools-code-colony.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/namlools-code-colony/namlools-code-colony_take2.mp4",
+          "size_mb": 0.4,
+          "recorded_at": "2026-12-15T02:07:56.911476+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "oasis-aviary-rescue",
+      "title": "Oasis Aviary Rescue",
+      "url": "https://cleanarcade.com/games/oasis-aviary-rescue.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/oasis-aviary-rescue.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/oasis-aviary-rescue/oasis-aviary-rescue_take1.mp4",
+          "size_mb": 2.09,
+          "recorded_at": "2026-12-15T02:06:53.920435+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/oasis-aviary-rescue.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/oasis-aviary-rescue/oasis-aviary-rescue_take2.mp4",
+          "size_mb": 2.23,
+          "recorded_at": "2026-12-15T02:08:08.645713+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "oasis-putt",
+      "title": "Oasis Putt",
+      "url": "https://cleanarcade.com/games/oasis-putt.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/oasis-putt.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/oasis-putt/oasis-putt_take1.mp4",
+          "size_mb": 0.1,
+          "recorded_at": "2026-12-15T02:08:33.004903+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/oasis-putt.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/oasis-putt/oasis-putt_take2.mp4",
+          "size_mb": 0.1,
+          "recorded_at": "2026-12-15T02:09:14.441774+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "othello",
+      "title": "Othello",
+      "url": "https://cleanarcade.com/games/othello.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/othello.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/othello/othello_take1.mp4",
+          "size_mb": 0.6,
+          "recorded_at": "2026-12-15T02:20:32.663320+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/othello.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/othello/othello_take2.mp4",
+          "size_mb": 0.33,
+          "recorded_at": "2026-12-15T02:21:07.330121+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "plushie-workshop",
+      "title": "Hi! I’m Wafi. Let’s play Plushie Workshop!Today’s pick",
+      "url": "https://cleanarcade.com/games/plushie-workshop.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/plushie-workshop.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/plushie-workshop/plushie-workshop_take1.mp4",
+          "size_mb": 0.29,
+          "recorded_at": "2026-12-15T02:09:12.822346+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/plushie-workshop.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/plushie-workshop/plushie-workshop_take2.mp4",
+          "size_mb": 0.48,
+          "recorded_at": "2026-12-15T02:09:46.232771+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "pool-billiards",
+      "title": "Pool Billiards",
+      "url": "https://cleanarcade.com/games/pool-billiards.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/pool-billiards.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/pool-billiards/pool-billiards_take1.mp4",
+          "size_mb": 0.32,
+          "recorded_at": "2026-12-15T02:14:53.854978+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/pool-billiards.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/pool-billiards/pool-billiards_take2.mp4",
+          "size_mb": 0.37,
+          "recorded_at": "2026-12-15T02:15:26.868512+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "rafrafs-dash-race",
+      "title": "Rafrafs Dash Race",
+      "url": "https://cleanarcade.com/games/rafrafs-dash-race.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/rafrafs-dash-race.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/rafrafs-dash-race/rafrafs-dash-race_take1.mp4",
+          "size_mb": 0.63,
+          "recorded_at": "2026-12-15T02:08:47.093784+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/rafrafs-dash-race.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/rafrafs-dash-race/rafrafs-dash-race_take2.mp4",
+          "size_mb": 0.54,
+          "recorded_at": "2026-12-15T02:09:21.596486+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "ramadan-drummer",
+      "title": "Ramadan Drummer",
+      "url": "https://cleanarcade.com/games/ramadan-drummer.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/ramadan-drummer.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/ramadan-drummer/ramadan-drummer_take1.mp4",
+          "size_mb": 0.48,
+          "recorded_at": "2026-12-15T02:13:39.752851+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/ramadan-drummer.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/ramadan-drummer/ramadan-drummer_take2.mp4",
+          "size_mb": 0.52,
+          "recorded_at": "2026-12-15T02:15:06.891802+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "rooftop-tennis",
+      "title": "Rooftop Tennis",
+      "url": "https://cleanarcade.com/games/rooftop-tennis.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/rooftop-tennis.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/rooftop-tennis/rooftop-tennis_take1.mp4",
+          "size_mb": 1.18,
+          "recorded_at": "2026-12-15T02:10:39.170803+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/rooftop-tennis.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/rooftop-tennis/rooftop-tennis_take2.mp4",
+          "size_mb": 1.26,
+          "recorded_at": "2026-12-15T02:13:15.433457+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "royal-patisserie",
+      "title": "Royal Patisserie",
+      "url": "https://cleanarcade.com/games/royal-patisserie.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/royal-patisserie.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/royal-patisserie/royal-patisserie_take1.mp4",
+          "size_mb": 0.09,
+          "recorded_at": "2026-12-15T02:07:07.723557+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/royal-patisserie.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/royal-patisserie/royal-patisserie_take2.mp4",
+          "size_mb": 0.08,
+          "recorded_at": "2026-12-15T02:08:11.934910+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "sadaqah-scale",
+      "title": "Sadaqah Scale",
+      "url": "https://cleanarcade.com/games/sadaqah-scale.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/sadaqah-scale.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/sadaqah-scale/sadaqah-scale_take1.mp4",
+          "size_mb": 0.28,
+          "recorded_at": "2026-12-15T02:08:30.350833+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/sadaqah-scale.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/sadaqah-scale/sadaqah-scale_take2.mp4",
+          "size_mb": 0.33,
+          "recorded_at": "2026-12-15T02:09:05.099339+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "sadaqah-scramble",
+      "title": "Sadaqah Scramble",
+      "url": "https://cleanarcade.com/games/sadaqah-scramble.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/sadaqah-scramble.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/sadaqah-scramble/sadaqah-scramble_take1.mp4",
+          "size_mb": 0.16,
+          "recorded_at": "2026-12-15T02:08:41.728814+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/sadaqah-scramble.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/sadaqah-scramble/sadaqah-scramble_take2.mp4",
+          "size_mb": 0.19,
+          "recorded_at": "2026-12-15T02:09:15.750825+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "sadaqah-slingshot",
+      "title": "Sadaqah Slingshot",
+      "url": "https://cleanarcade.com/games/sadaqah-slingshot.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/sadaqah-slingshot.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/sadaqah-slingshot/sadaqah-slingshot_take1.mp4",
+          "size_mb": 0.45,
+          "recorded_at": "2026-12-15T02:10:34.155455+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/sadaqah-slingshot.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/sadaqah-slingshot/sadaqah-slingshot_take2.mp4",
+          "size_mb": 0.21,
+          "recorded_at": "2026-12-15T02:11:42.683502+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "salon-al-jamal",
+      "title": "Salon Al Jamal",
+      "url": "https://cleanarcade.com/games/salon-al-jamal.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/salon-al-jamal.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/salon-al-jamal/salon-al-jamal_take1.mp4",
+          "size_mb": 0.17,
+          "recorded_at": "2026-12-15T02:22:36.191895+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/salon-al-jamal.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/salon-al-jamal/salon-al-jamal_take2.mp4",
+          "size_mb": 0.2,
+          "recorded_at": "2026-12-15T02:25:21.351043+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "sanads-bridge-builders",
+      "title": "Sanads Bridge Builders",
+      "url": "https://cleanarcade.com/games/sanads-bridge-builders.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/sanads-bridge-builders.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/sanads-bridge-builders/sanads-bridge-builders_take1.mp4",
+          "size_mb": 0.46,
+          "recorded_at": "2026-12-15T02:10:23.943881+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/sanads-bridge-builders.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/sanads-bridge-builders/sanads-bridge-builders_take2.mp4",
+          "size_mb": 0.42,
+          "recorded_at": "2026-12-15T02:10:56.010863+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "shallals-dhow-regatta",
+      "title": "Shallals Dhow Regatta",
+      "url": "https://cleanarcade.com/games/shallals-dhow-regatta.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/shallals-dhow-regatta.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/shallals-dhow-regatta/shallals-dhow-regatta_take1.mp4",
+          "size_mb": 0.49,
+          "recorded_at": "2026-12-15T02:16:40.218232+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/shallals-dhow-regatta.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/shallals-dhow-regatta/shallals-dhow-regatta_take2.mp4",
+          "size_mb": 0.75,
+          "recorded_at": "2026-12-15T02:18:03.381534+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "shatranj-chess",
+      "title": "Shatranj Chess",
+      "url": "https://cleanarcade.com/games/shatranj-chess.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/shatranj-chess.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/shatranj-chess/shatranj-chess_take1.mp4",
+          "size_mb": 0.25,
+          "recorded_at": "2026-12-15T02:09:54.052091+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/shatranj-chess.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/shatranj-chess/shatranj-chess_take2.mp4",
+          "size_mb": 0.29,
+          "recorded_at": "2026-12-15T02:10:26.545408+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "shield-of-sabr",
+      "title": "Shield Of Sabr",
+      "url": "https://cleanarcade.com/games/shield-of-sabr.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/shield-of-sabr.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/shield-of-sabr/shield-of-sabr_take1.mp4",
+          "size_mb": 0.08,
+          "recorded_at": "2026-12-15T02:15:56.147103+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/shield-of-sabr.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/shield-of-sabr/shield-of-sabr_take2.mp4",
+          "size_mb": 0.08,
+          "recorded_at": "2026-12-15T02:16:51.586242+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "silk-scarf-studio",
+      "title": "Silk Scarf Studio",
+      "url": "https://cleanarcade.com/games/silk-scarf-studio.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/silk-scarf-studio.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/silk-scarf-studio/silk-scarf-studio_take1.mp4",
+          "size_mb": 0.37,
+          "recorded_at": "2026-12-15T02:13:51.259014+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/silk-scarf-studio.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/silk-scarf-studio/silk-scarf-studio_take2.mp4",
+          "size_mb": 0.41,
+          "recorded_at": "2026-12-15T02:14:42.995808+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "silly-faces",
+      "title": "Silly Faces",
+      "url": "https://cleanarcade.com/games/silly-faces.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/silly-faces.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/silly-faces/silly-faces_take1.mp4",
+          "size_mb": 0.21,
+          "recorded_at": "2026-12-15T02:09:18.274965+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/silly-faces.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/silly-faces/silly-faces_take2.mp4",
+          "size_mb": 0.19,
+          "recorded_at": "2026-12-15T02:09:57.979048+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "sky-jumper",
+      "title": "Sky Jumper",
+      "url": "https://cleanarcade.com/games/sky-jumper.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/sky-jumper.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/sky-jumper/sky-jumper_take1.mp4",
+          "size_mb": 0.13,
+          "recorded_at": "2026-12-15T02:10:11.921016+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/sky-jumper.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/sky-jumper/sky-jumper_take2.mp4",
+          "size_mb": 0.15,
+          "recorded_at": "2026-12-15T02:13:09.553913+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "snack-drop-frenzy",
+      "title": "Snack Drop Frenzy",
+      "url": "https://cleanarcade.com/games/snack-drop-frenzy.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/snack-drop-frenzy.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/snack-drop-frenzy/snack-drop-frenzy_take1.mp4",
+          "size_mb": 0.23,
+          "recorded_at": "2026-12-15T02:10:11.635464+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/snack-drop-frenzy.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/snack-drop-frenzy/snack-drop-frenzy_take2.mp4",
+          "size_mb": 0.11,
+          "recorded_at": "2026-12-15T02:11:49.567667+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "snakes-and-ladders",
+      "title": "Snakes And Ladders",
+      "url": "https://cleanarcade.com/games/snakes-and-ladders.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/snakes-and-ladders.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/snakes-and-ladders/snakes-and-ladders_take1.mp4",
+          "size_mb": 0.42,
+          "recorded_at": "2026-12-15T02:13:42.360313+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/snakes-and-ladders.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/snakes-and-ladders/snakes-and-ladders_take2.mp4",
+          "size_mb": 0.34,
+          "recorded_at": "2026-12-15T02:14:17.409022+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "snapstyle-dress-up",
+      "title": "Snapstyle Dress Up",
+      "url": "https://cleanarcade.com/games/snapstyle-dress-up.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/snapstyle-dress-up.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/snapstyle-dress-up/snapstyle-dress-up_take1.mp4",
+          "size_mb": 2.12,
+          "recorded_at": "2026-12-15T02:31:25.460884+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/snapstyle-dress-up.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/snapstyle-dress-up/snapstyle-dress-up_take2.mp4",
+          "size_mb": 2.53,
+          "recorded_at": "2026-12-15T02:38:12.741966+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "souq-market",
+      "title": "Souq Market",
+      "url": "https://cleanarcade.com/games/souq-market.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/souq-market.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/souq-market/souq-market_take1.mp4",
+          "size_mb": 0.35,
+          "recorded_at": "2026-12-15T02:11:48.800987+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/souq-market.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/souq-market/souq-market_take2.mp4",
+          "size_mb": 0.3,
+          "recorded_at": "2026-12-15T02:13:05.794126+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "space-fighter",
+      "title": "Space Fighter",
+      "url": "https://cleanarcade.com/games/space-fighter.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/space-fighter.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/space-fighter/space-fighter_take1.mp4",
+          "size_mb": 0.15,
+          "recorded_at": "2026-12-15T02:20:00.125118+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/space-fighter.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/space-fighter/space-fighter_take2.mp4",
+          "size_mb": 0.17,
+          "recorded_at": "2026-12-15T02:24:59.262892+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "spear-fish-catcher",
+      "title": "Spear Fish Catcher",
+      "url": "https://cleanarcade.com/games/spear-fish-catcher.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/spear-fish-catcher.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/spear-fish-catcher/spear-fish-catcher_take1.mp4",
+          "size_mb": 0.74,
+          "recorded_at": "2026-12-15T02:11:37.985548+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/spear-fish-catcher.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/spear-fish-catcher/spear-fish-catcher_take2.mp4",
+          "size_mb": 0.61,
+          "recorded_at": "2026-12-15T02:12:54.399792+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "spin-the-wheel",
+      "title": "Spin The Wheel",
+      "url": "https://cleanarcade.com/games/spin-the-wheel.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/spin-the-wheel.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/spin-the-wheel/spin-the-wheel_take1.mp4",
+          "size_mb": 2.74,
+          "recorded_at": "2026-12-15T02:19:02.889640+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/spin-the-wheel.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/spin-the-wheel/spin-the-wheel_take2.mp4",
+          "size_mb": 3.1,
+          "recorded_at": "2026-12-15T02:20:50.680308+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "squishy-fruits",
+      "title": "Squishy Fruits",
+      "url": "https://cleanarcade.com/games/squishy-fruits.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/squishy-fruits.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/squishy-fruits/squishy-fruits_take1.mp4",
+          "size_mb": 0.14,
+          "recorded_at": "2026-12-15T02:15:16.469057+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/squishy-fruits.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/squishy-fruits/squishy-fruits_take2.mp4",
+          "size_mb": 0.12,
+          "recorded_at": "2026-12-15T02:16:21.832423+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "stars-of-geometry",
+      "title": "Stars Of Geometry",
+      "url": "https://cleanarcade.com/games/stars-of-geometry.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/stars-of-geometry.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/stars-of-geometry/stars-of-geometry_take1.mp4",
+          "size_mb": 0.21,
+          "recorded_at": "2026-12-15T02:10:36.168800+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/stars-of-geometry.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/stars-of-geometry/stars-of-geometry_take2.mp4",
+          "size_mb": 0.31,
+          "recorded_at": "2026-12-15T02:11:09.409258+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "stories-of-the-prophets",
+      "title": "Stories Of The Prophets",
+      "url": "https://cleanarcade.com/games/stories-of-the-prophets.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/stories-of-the-prophets.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/stories-of-the-prophets/stories-of-the-prophets_take1.mp4",
+          "size_mb": 0.35,
+          "recorded_at": "2026-12-15T02:15:03.907714+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/stories-of-the-prophets.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/stories-of-the-prophets/stories-of-the-prophets_take2.mp4",
+          "size_mb": 0.37,
+          "recorded_at": "2026-12-15T02:15:38.617168+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "striker-star",
+      "title": "Striker Star",
+      "url": "https://cleanarcade.com/games/striker-star.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/striker-star.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/striker-star/striker-star_take1.mp4",
+          "size_mb": 0.1,
+          "recorded_at": "2026-12-15T02:13:20.576571+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/striker-star.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/striker-star/striker-star_take2.mp4",
+          "size_mb": 0.16,
+          "recorded_at": "2026-12-15T02:15:03.953135+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "sunnah-steps",
+      "title": "Sunnah Steps",
+      "url": "https://cleanarcade.com/games/sunnah-steps.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/sunnah-steps.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/sunnah-steps/sunnah-steps_take1.mp4",
+          "size_mb": 0.33,
+          "recorded_at": "2026-12-15T02:14:52.282754+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/sunnah-steps.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/sunnah-steps/sunnah-steps_take2.mp4",
+          "size_mb": 0.29,
+          "recorded_at": "2026-12-15T02:15:26.579004+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "tale-of-the-traveler",
+      "title": "Tale Of The Traveler",
+      "url": "https://cleanarcade.com/games/tale-of-the-traveler.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/tale-of-the-traveler.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/tale-of-the-traveler/tale-of-the-traveler_take1.mp4",
+          "size_mb": 2.8,
+          "recorded_at": "2026-12-15T02:39:01.505823+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/tale-of-the-traveler.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/tale-of-the-traveler/tale-of-the-traveler_take2.mp4",
+          "size_mb": 2.42,
+          "recorded_at": "2026-12-15T02:39:49.485959+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "tawla-backgammon",
+      "title": "Tawla Backgammon",
+      "url": "https://cleanarcade.com/games/tawla-backgammon.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/tawla-backgammon.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/tawla-backgammon/tawla-backgammon_take1.mp4",
+          "size_mb": 0.25,
+          "recorded_at": "2026-12-15T02:14:09.900197+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/tawla-backgammon.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/tawla-backgammon/tawla-backgammon_take2.mp4",
+          "size_mb": 0.36,
+          "recorded_at": "2026-12-15T02:14:43.450470+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "thaljis-snowy-slopes",
+      "title": "Thaljis Snowy Slopes",
+      "url": "https://cleanarcade.com/games/thaljis-snowy-slopes.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/thaljis-snowy-slopes.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/thaljis-snowy-slopes/thaljis-snowy-slopes_take1.mp4",
+          "size_mb": 0.5,
+          "recorded_at": "2026-12-15T02:28:23.559871+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/thaljis-snowy-slopes.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/thaljis-snowy-slopes/thaljis-snowy-slopes_take2.mp4",
+          "size_mb": 0.31,
+          "recorded_at": "2026-12-15T02:29:17.824462+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "the-ninja-maze",
+      "title": "The Ninja Maze",
+      "url": "https://cleanarcade.com/games/the-ninja-maze.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/the-ninja-maze.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/the-ninja-maze/the-ninja-maze_take1.mp4",
+          "size_mb": 0.23,
+          "recorded_at": "2026-12-15T02:13:40.850103+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/the-ninja-maze.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/the-ninja-maze/the-ninja-maze_take2.mp4",
+          "size_mb": 0.22,
+          "recorded_at": "2026-12-15T02:14:41.577213+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "tic-tac-toe",
+      "title": "Tic Tac Toe",
+      "url": "https://cleanarcade.com/games/tic-tac-toe.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/tic-tac-toe.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/tic-tac-toe/tic-tac-toe_take1.mp4",
+          "size_mb": 0.15,
+          "recorded_at": "2026-12-15T02:21:26.216869+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/tic-tac-toe.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/tic-tac-toe/tic-tac-toe_take2.mp4",
+          "size_mb": 0.32,
+          "recorded_at": "2026-12-15T02:22:08.530779+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "tidy-time",
+      "title": "Tidy Time",
+      "url": "https://cleanarcade.com/games/tidy-time.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/tidy-time.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/tidy-time/tidy-time_take1.mp4",
+          "size_mb": 0.06,
+          "recorded_at": "2026-12-15T02:17:31.537255+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/tidy-time.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/tidy-time/tidy-time_take2.mp4",
+          "size_mb": 0.08,
+          "recorded_at": "2026-12-15T02:18:30.743173+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "track-sprint",
+      "title": "Track Sprint",
+      "url": "https://cleanarcade.com/games/track-sprint.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/track-sprint.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/track-sprint/track-sprint_take1.mp4",
+          "size_mb": 2.89,
+          "recorded_at": "2026-12-15T02:13:36.350334+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/track-sprint.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/track-sprint/track-sprint_take2.mp4",
+          "size_mb": 3.16,
+          "recorded_at": "2026-12-15T02:16:02.280451+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "wadi-rider",
+      "title": "Wadi Rider",
+      "url": "https://cleanarcade.com/games/wadi-rider.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/wadi-rider.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/wadi-rider/wadi-rider_take1.mp4",
+          "size_mb": 0.16,
+          "recorded_at": "2026-12-15T02:16:40.259661+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/wadi-rider.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/wadi-rider/wadi-rider_take2.mp4",
+          "size_mb": 0.11,
+          "recorded_at": "2026-12-15T02:19:17.269945+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "wamdas-shadow-garden",
+      "title": "Wamdas Shadow Garden",
+      "url": "https://cleanarcade.com/games/wamdas-shadow-garden.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/wamdas-shadow-garden.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/wamdas-shadow-garden/wamdas-shadow-garden_take1.mp4",
+          "size_mb": 0.17,
+          "recorded_at": "2026-12-15T02:16:48.950920+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/wamdas-shadow-garden.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/wamdas-shadow-garden/wamdas-shadow-garden_take2.mp4",
+          "size_mb": 0.16,
+          "recorded_at": "2026-12-15T02:17:56.915796+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "wobble-tower",
+      "title": "Wobble Tower",
+      "url": "https://cleanarcade.com/games/wobble-tower.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/wobble-tower.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/wobble-tower/wobble-tower_take1.mp4",
+          "size_mb": 0.06,
+          "recorded_at": "2026-12-15T02:16:01.816967+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/wobble-tower.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/wobble-tower/wobble-tower_take2.mp4",
+          "size_mb": 0.06,
+          "recorded_at": "2026-12-15T02:17:31.669227+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "wudu-waterfall",
+      "title": "Wudu Waterfall",
+      "url": "https://cleanarcade.com/games/wudu-waterfall.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/wudu-waterfall.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/wudu-waterfall/wudu-waterfall_take1.mp4",
+          "size_mb": 0.46,
+          "recorded_at": "2026-12-15T02:40:34.656554+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/wudu-waterfall.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/wudu-waterfall/wudu-waterfall_take2.mp4",
+          "size_mb": 0.52,
+          "recorded_at": "2026-12-15T02:41:19.754861+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "x",
+      "title": "X",
+      "url": "https://cleanarcade.com/games/x.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/x.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/x/x_take1.mp4",
+          "size_mb": 0.16,
+          "recorded_at": "2026-12-15T02:15:15.747483+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/x.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/x/x_take2.mp4",
+          "size_mb": 0.17,
+          "recorded_at": "2026-12-15T02:15:47.684768+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "zaqzooqs-team-trail",
+      "title": "Zaqzooqs Team Trail",
+      "url": "https://cleanarcade.com/games/zaqzooqs-team-trail.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/zaqzooqs-team-trail.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/zaqzooqs-team-trail/zaqzooqs-team-trail_take1.mp4",
+          "size_mb": 0.38,
+          "recorded_at": "2026-12-15T02:30:40.825728+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/zaqzooqs-team-trail.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/zaqzooqs-team-trail/zaqzooqs-team-trail_take2.mp4",
+          "size_mb": 0.58,
+          "recorded_at": "2026-12-15T02:31:16.955828+00:00"
+        }
+      ]
+    },
+    {
+      "slug": "zareefs-safari-snapshots",
+      "title": "Zareefs Safari Snapshots",
+      "url": "https://cleanarcade.com/games/zareefs-safari-snapshots.html",
+      "takes": [
+        {
+          "take": 1,
+          "lang": "ar",
+          "url": "https://cleanarcade.com/games/zareefs-safari-snapshots.html?ca-embed=1&lang=ar&autostart=1",
+          "file": "videos/zareefs-safari-snapshots/zareefs-safari-snapshots_take1.mp4",
+          "size_mb": 0.3,
+          "recorded_at": "2026-12-15T02:15:51.606463+00:00"
+        },
+        {
+          "take": 2,
+          "lang": "en",
+          "url": "https://cleanarcade.com/games/zareefs-safari-snapshots.html?ca-embed=1&lang=en&autostart=1",
+          "file": "videos/zareefs-safari-snapshots/zareefs-safari-snapshots_take2.mp4",
+          "size_mb": 0.61,
+          "recorded_at": "2026-12-15T02:16:46.130904+00:00"
+        }
+      ]
+    }
+  ]
+}

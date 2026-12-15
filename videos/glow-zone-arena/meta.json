@@ -1,0 +1,23 @@
+{
+  "slug": "glow-zone-arena",
+  "title": "Glow Zone Arena",
+  "url": "https://cleanarcade.com/games/glow-zone-arena.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/glow-zone-arena.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/glow-zone-arena/glow-zone-arena_take1.mp4",
+      "size_mb": 0.44,
+      "recorded_at": "2026-12-15T02:02:03.300729+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/glow-zone-arena.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/glow-zone-arena/glow-zone-arena_take2.mp4",
+      "size_mb": 0.43,
+      "recorded_at": "2026-12-15T02:02:35.847650+00:00"
+    }
+  ]
+}

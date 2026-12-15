@@ -1,0 +1,23 @@
+{
+  "slug": "tidy-time",
+  "title": "Tidy Time",
+  "url": "https://cleanarcade.com/games/tidy-time.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/tidy-time.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/tidy-time/tidy-time_take1.mp4",
+      "size_mb": 0.06,
+      "recorded_at": "2026-12-15T02:17:31.537255+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/tidy-time.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/tidy-time/tidy-time_take2.mp4",
+      "size_mb": 0.08,
+      "recorded_at": "2026-12-15T02:18:30.743173+00:00"
+    }
+  ]
+}

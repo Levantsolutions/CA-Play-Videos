@@ -1,0 +1,23 @@
+{
+  "slug": "halal-baking-academy",
+  "title": "Halal Baking Academy",
+  "url": "https://cleanarcade.com/games/halal-baking-academy.html",
+  "takes": [
+    {
+      "take": 1,
+      "lang": "ar",
+      "url": "https://cleanarcade.com/games/halal-baking-academy.html?ca-embed=1&lang=ar&autostart=1",
+      "file": "videos/halal-baking-academy/halal-baking-academy_take1.mp4",
+      "size_mb": 0.12,
+      "recorded_at": "2026-12-15T02:13:31.616675+00:00"
+    },
+    {
+      "take": 2,
+      "lang": "en",
+      "url": "https://cleanarcade.com/games/halal-baking-academy.html?ca-embed=1&lang=en&autostart=1",
+      "file": "videos/halal-baking-academy/halal-baking-academy_take2.mp4",
+      "size_mb": 0.14,
+      "recorded_at": "2026-12-15T02:15:11.299895+00:00"
+    }
+  ]
+}
