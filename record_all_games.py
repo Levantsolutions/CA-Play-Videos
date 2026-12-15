@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
 Clean Arcade 121-Game Automated Real-Gameplay Recorder
-Discovers all games directly from https://cleanarcade.com, plays every game twice
-(Take 1 and Take 2), and saves crisp 1080x1920 (9:16) H.264 MP4 clips ready for
-Instagram Reels, TikTok, and YouTube Shorts.
+Discovers all games directly from https://cleanarcade.com (via sitemap.xml,
+loaded catalog scripts/JSON, and DOM links), plays every game twice (Take 1 and
+Take 2), and saves crisp 1080x1920 (9:16) H.264 MP4 clips ready for Instagram
+Reels, TikTok, and YouTube Shorts.
 
 Usage:
   python3 record_all_games.py --out-dir videos --take1-lang ar --take2-lang en
@@ -14,7 +15,6 @@ Usage:
 import argparse
 import asyncio
 import json
-import os
 import random
 import re
 import shutil
@@ -23,12 +23,11 @@ import sys
 import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Tuple
 from urllib.parse import urljoin, urlparse
 
-from playwright.async_api import Page, async_playwright
-
 HOME_URL = "https://cleanarcade.com/"
+SITEMAP_URL = "https://cleanarcade.com/sitemap.xml"
 VIEWPORT = {"width": 540, "height": 960}
 RECORD_SIZE = {"width": 1080, "height": 1920}
 
@@ -69,50 +68,109 @@ def slug_from_url(url: str) -> str:
     return slug or "game"
 
 
+def extract_game_paths(text: str) -> List[str]:
+    """Extract all unique games/<slug>.html paths from any XML, HTML, JS, or JSON text."""
+    matches = re.findall(r"(?:https?://cleanarcade\.com)?/?(games/[a-zA-Z0-9_-]+\.html)", text, flags=re.IGNORECASE)
+    return sorted(set(matches))
+
+
 async def discover_games(browser) -> List[Dict[str, str]]:
-    """Crawl https://cleanarcade.com/ and return all unique game URLs and titles."""
+    """
+    Bulletproof 3-layer discovery for all Clean Arcade games:
+    1. https://cleanarcade.com/sitemap.xml
+    2. Network JS/JSON/HTML payloads loaded by https://cleanarcade.com/
+    3. DOM anchors and data attributes on https://cleanarcade.com/
+    """
     context = await browser.new_context(viewport={"width": 1280, "height": 900})
     page = await context.new_page()
-    await page.goto(HOME_URL, wait_until="domcontentloaded", timeout=60000)
-    await page.wait_for_timeout(2500)
 
-    raw_links = await page.evaluate(
+    seen: Dict[str, Dict[str, str]] = {}
+
+    def register(url_or_path: str, title: str = ""):
+        full_url = urljoin(HOME_URL, url_or_path).split("?")[0].split("#")[0]
+        if "/games/" not in full_url or not full_url.endswith(".html"):
+            return
+        slug = slug_from_url(full_url)
+        clean_title = (title or "").strip()
+        if not clean_title or clean_title.lower() in {"play", "العب"}:
+            clean_title = slug.replace("-", " ").title()
+        if slug not in seen:
+            seen[slug] = {"slug": slug, "title": clean_title, "url": full_url}
+        elif seen[slug]["title"].lower() == slug.replace("-", " ") and clean_title.lower() != slug.replace("-", " "):
+            seen[slug]["title"] = clean_title
+
+    # Layer 1: Fetch sitemap.xml directly
+    try:
+        resp = await context.request.get(SITEMAP_URL, timeout=30000)
+        if resp.ok:
+            xml_text = await resp.text()
+            for rel in extract_game_paths(xml_text):
+                register(rel)
+            print(f"[Discovery] sitemap.xml yielded {len(seen)} games")
+    except Exception as exc:
+        print(f"[Discovery] sitemap.xml check skipped: {exc}")
+
+    # Layer 2: Capture any JSON/JS catalog responses while loading homepage
+    captured_blobs: List[str] = []
+
+    async def on_response(response):
+        try:
+            ctype = (response.headers.get("content-type") or "").lower()
+            if any(t in ctype for t in ("json", "javascript", "html", "text")) and "cleanarcade.com" in response.url:
+                body = await response.text()
+                if "games/" in body:
+                    captured_blobs.append(body)
+        except Exception:
+            pass
+
+    page.on("response", on_response)
+    await page.goto(HOME_URL, wait_until="networkidle", timeout=60000)
+    await page.wait_for_timeout(2000)
+
+    # Parse full rendered HTML + captured JS/JSON responses
+    html = await page.content()
+    captured_blobs.append(html)
+    for blob in captured_blobs:
+        for rel in extract_game_paths(blob):
+            register(rel)
+
+    # Layer 3: DOM anchors, onclicks, and data attributes (also picks up human titles)
+    dom_items = await page.evaluate(
         """() => {
-            const anchors = Array.from(document.querySelectorAll('a[href]'));
-            return anchors
-                .map(a => {
-                    const href = a.getAttribute('href') || '';
-                    const card = a.closest('article, .game-card, .card, li, div');
+            const out = [];
+            document.querySelectorAll('a[href], [data-href], [data-url], [data-game], [onclick]').forEach(el => {
+                const raw = el.getAttribute('href') || el.getAttribute('data-href') || el.getAttribute('data-url') || el.getAttribute('data-game') || el.getAttribute('onclick') || '';
+                const m = raw.match(/games\\/[a-zA-Z0-9_-]+\\.html/i);
+                if (m) {
+                    const card = el.closest('article, .game-card, .card, li, div');
                     const heading = card ? card.querySelector('h1, h2, h3, h4, .title, .game-title') : null;
-                    const title = (heading && heading.textContent) || a.getAttribute('aria-label') || a.textContent || '';
-                    return { href, title: title.trim().replace(/\\s+/g, ' ') };
-                })
-                .filter(item => /games\\/[a-zA-Z0-9_-]+\\.html/i.test(item.href));
+                    const title = (heading && heading.textContent) || el.getAttribute('aria-label') || el.textContent || '';
+                    out.push({ path: m[0], title: title.trim().replace(/\\s+/g, ' ') });
+                }
+            });
+            return out;
         }"""
     )
+    for item in dom_items:
+        register(item["path"], item.get("title", ""))
+
     await context.close()
 
-    seen = {}
-    for item in raw_links:
-        full_url = urljoin(HOME_URL, item["href"]).split("?")[0].split("#")[0]
-        slug = slug_from_url(full_url)
-        if slug not in seen:
-            title = item["title"]
-            if not title or title.lower() in {"play", "العب"}:
-                title = slug.replace("-", " ").title()
-            seen[slug] = {"slug": slug, "title": title, "url": full_url}
-
     games = sorted(seen.values(), key=lambda g: g["slug"])
-    print(f"Discovered {len(games)} games on {HOME_URL}")
+    print(f"[Discovery] Total unique games discovered: {len(games)}")
+    if not games:
+        raise RuntimeError(
+            "Discovered 0 games on https://cleanarcade.com. "
+            "Check if cleanarcade.com changed its URL structure or blocked headless Chromium."
+        )
     return games
 
 
-async def dismiss_intro_and_start(page: Page):
+async def dismiss_intro_and_start(page: Any):
     """Click start/play buttons and unlock WebAudio / canvas focus."""
     await page.wait_for_timeout(1800)
     cx, cy = VIEWPORT["width"] // 2, VIEWPORT["height"] // 2
 
-    # Try clicking visible start buttons (up to 2 screens deep, e.g., splash -> mode picker)
     for _ in range(2):
         clicked = False
         for sel in START_SELECTORS:
@@ -126,7 +184,6 @@ async def dismiss_intro_and_start(page: Page):
             except Exception:
                 pass
         if not clicked:
-            # Tap center and lower-center of canvas to start canvas-drawn start buttons
             await page.mouse.click(cx, cy)
             await page.wait_for_timeout(500)
             await page.mouse.click(cx, int(VIEWPORT["height"] * 0.65))
@@ -134,7 +191,7 @@ async def dismiss_intro_and_start(page: Page):
             break
 
 
-async def maybe_click_continue(page: Page):
+async def maybe_click_continue(page: Any):
     """If a round finishes mid-recording, click Next/Retry so gameplay keeps moving."""
     for sel in CONTINUE_SELECTORS:
         try:
@@ -147,10 +204,9 @@ async def maybe_click_continue(page: Page):
             pass
 
 
-async def play_global_cup(page: Page, take_num: int, duration_sec: int):
+async def play_global_cup(page: Any, take_num: int, duration_sec: int):
     """Custom verified controls for CA Studio Global Cup (11v11 match or penalty shootout)."""
     if take_num == 2:
-        # Penalty shootout choreography
         aim_seq = [
             (["ArrowRight", "ArrowUp"], 0.45),
             (["ArrowLeft", "ArrowUp"], 0.45),
@@ -197,7 +253,7 @@ async def play_global_cup(page: Page, take_num: int, duration_sec: int):
             idx += 1
 
 
-async def get_play_area(page: Page) -> Tuple[float, float, float, float]:
+async def get_play_area(page: Any) -> Tuple[float, float, float, float]:
     """Return bounding box (x, y, w, h) of the main canvas or viewport fallback."""
     try:
         canvas = page.locator("canvas").first
@@ -210,7 +266,7 @@ async def get_play_area(page: Page) -> Tuple[float, float, float, float]:
     return 0.0, 0.0, float(VIEWPORT["width"]), float(VIEWPORT["height"])
 
 
-async def play_universal(page: Page, slug: str, take_num: int, duration_sec: int):
+async def play_universal(page: Any, slug: str, take_num: int, duration_sec: int):
     """
     Universal hybrid gameplay driver for arcade, puzzle, board, sports, and touch games.
     Uses a deterministic seed per (slug, take_num) so Take 1 and Take 2 show distinct moments.
@@ -229,7 +285,6 @@ async def play_universal(page: Page, slug: str, take_num: int, duration_sec: int
         mode = step % 4
 
         if mode == 0:
-            # Smooth touch/mouse drag or swipe across the play area (great for slicers, golf, pool, puzzles)
             x1 = bx + bw * rng.uniform(0.22, 0.78)
             y1 = by + bh * rng.uniform(0.28, 0.75)
             x2 = bx + bw * rng.uniform(0.18, 0.82)
@@ -242,7 +297,6 @@ async def play_universal(page: Page, slug: str, take_num: int, duration_sec: int
             elapsed += 0.65
 
         elif mode == 1:
-            # Directional hold + action tap (great for runners, racers, fighters, sports)
             k1 = rng.choice(dir_keys)
             k2 = rng.choice(wasd_keys)
             act = rng.choice(action_keys)
@@ -257,7 +311,6 @@ async def play_universal(page: Page, slug: str, take_num: int, duration_sec: int
             elapsed += hold + 0.35
 
         elif mode == 2:
-            # Rhythmic multi-taps on interactive playfield zones (great for board, match-3, tap, dress-up)
             for _ in range(3):
                 tx = bx + bw * rng.uniform(0.20, 0.80)
                 ty = by + bh * rng.uniform(0.25, 0.78)
@@ -266,7 +319,6 @@ async def play_universal(page: Page, slug: str, take_num: int, duration_sec: int
             elapsed += 0.90
 
         else:
-            # Quick lane switch / jump / secondary tap + check for round-end Continue buttons
             k = rng.choice(dir_keys)
             await page.keyboard.down(k)
             await asyncio.sleep(0.45)
@@ -396,9 +448,12 @@ async def run(args):
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    # Pure stdlib path for the commit-to-repo job (no Playwright import needed)
     if args.rebuild_catalog_only:
         rebuild_catalog(out_dir)
         return
+
+    from playwright.async_api import async_playwright
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(
