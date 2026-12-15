@@ -1,0 +1,131 @@
+name: Record All 121 Clean Arcade Games (2 Takes Each)
+
+on:
+  workflow_dispatch:
+    inputs:
+      game_filter:
+        description: "Optional comma-separated slugs (leave blank to record ALL 121 games)"
+        required: false
+        default: ""
+        type: string
+      take1_lang:
+        description: "Language for Take 1"
+        required: true
+        default: "ar"
+        type: choice
+        options:
+          - ar
+          - en
+          - fr
+          - de
+          - tr
+      take2_lang:
+        description: "Language for Take 2"
+        required: true
+        default: "en"
+        type: choice
+        options:
+          - en
+          - ar
+          - fr
+          - de
+          - tr
+      duration_sec:
+        description: "Seconds of gameplay per take (20-26 recommended for compact repo size)"
+        required: true
+        default: "22"
+        type: string
+      force_rerecord:
+        description: "Overwrite existing videos instead of resuming/skipping completed ones"
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  record-shards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Playwright, Chromium and FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install playwright
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Record assigned games (Shard ${{ matrix.shard }} of 10)
+        run: |
+          EXTRA_ARGS=""
+          if [ -n "${{ inputs.game_filter }}" ]; then
+            EXTRA_ARGS="$EXTRA_ARGS --filter ${{ inputs.game_filter }}"
+          fi
+          if [ "${{ inputs.force_rerecord }}" = "true" ]; then
+            EXTRA_ARGS="$EXTRA_ARGS --force-rerecord"
+          fi
+          python3 record_all_games.py \
+            --out-dir videos \
+            --shard ${{ matrix.shard }} \
+            --total-shards 10 \
+            --take1-lang ${{ inputs.take1_lang }} \
+            --take2-lang ${{ inputs.take2_lang }} \
+            --duration ${{ inputs.duration_sec }} \
+            $EXTRA_ARGS
+
+      - name: Upload shard videos
+        uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}-videos
+          path: videos/
+          retention-days: 3
+          if-no-files-found: ignore
+
+  commit-to-repo:
+    needs: record-shards
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Download all recorded shard videos
+        uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*-videos
+          path: videos/
+          merge-multiple: true
+
+      - name: Rebuild videos/catalog.json
+        run: python3 record_all_games.py --out-dir videos --rebuild-catalog-only
+
+      - name: Commit and push videos into repository
+        run: |
+          git config user.name "Clean Arcade Recorder Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add videos/
+          if git diff --cached --quiet; then
+            echo "No new videos to commit."
+            exit 0
+          fi
+          git commit -m "chore: record Clean Arcade real gameplay videos ($(date -u +%Y-%m-%d))"
+          git push
